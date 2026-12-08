@@ -1,0 +1,21 @@
+team,paceS,se,ciLow,ciHigh,nObs,rank,session
+Mercedes,-1.304,0.135,-1.569,-1.039,126,1.0,race
+Red Bull Racing,-1.161,0.113,-1.382,-0.94,128,2.0,race
+Ferrari,-0.669,0.093,-0.852,-0.487,130,3.0,race
+McLaren,-0.506,0.086,-0.675,-0.338,130,4.0,race
+Toro Rosso,-0.014,0.109,-0.228,0.2,129,5.0,race
+Renault,0.36,0.097,0.17,0.549,130,6.0,race
+Racing Point,0.611,0.104,0.406,0.815,127,7.0,race
+Haas F1 Team,0.656,0.101,0.458,0.853,109,8.0,race
+Alfa Romeo Racing,0.69,0.118,0.459,0.921,129,9.0,race
+Williams,1.338,0.107,1.128,1.549,127,10.0,race
+Mercedes,-0.796,0.026,-0.847,-0.745,6,,qualifying
+Red Bull Racing,-0.482,0.18,-0.836,-0.129,6,,qualifying
+Ferrari,-0.458,0.032,-0.521,-0.396,6,,qualifying
+McLaren,-0.124,0.126,-0.37,0.122,6,,qualifying
+Haas F1 Team,0.109,0.23,-0.341,0.559,5,,qualifying
+Alfa Romeo Racing,0.133,0.148,-0.157,0.424,5,,qualifying
+Toro Rosso,0.173,0.09,-0.004,0.35,4,,qualifying
+Renault,0.18,0.11,-0.036,0.396,3,,qualifying
+Racing Point,0.457,0.153,0.157,0.757,2,,qualifying
+Williams,0.809,0.457,-0.087,1.705,2,,qualifying

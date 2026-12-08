@@ -1,0 +1,62 @@
+/* ============================================================================
+   TWENTY SECONDS — design tokens
+   Design rule (say it once in the deck, then never break it):
+     TIMING  = what the pit wall sees live. Black timing-screen glass, IBM Plex Mono digits.
+     MODEL   = what our models computed. Purple edge, blueprint grid (purple = "fastest
+               overall" in F1 timing, so purple = the best estimate we have).
+     TRACK   = the race itself. The Hungaroring, drawn from real telemetry, is the
+               background world; its cars sit where they really were on that lap.
+   Colour = meaning:  teal = Mercedes / HAM / "us" · blue = Red Bull / VER / "them"
+                      amber = a decision the room makes · purple = model output
+                      tyre colours are ONLY ever used for tyre compounds.
+   ========================================================================== */
+:root {
+  /* surfaces */
+  --ink-0: #05070a;          /* deepest black (cold open, timing screen) */
+  --ink-1: #0a0e13;
+  --ink-2: #10161d;          /* panel body */
+  --ink-3: #18202a;          /* raised / rows */
+  --line: #24303d;           /* hairlines */
+  --line-2: #33424f;
+
+  /* text */
+  --text: #eef2f5;
+  --text-2: #b7c2cc;
+  --dim: #7d8a97;
+  --faint: #4b5865;
+
+  /* teams (2019 liveries) */
+  --merc: #00d2be;
+  --merc-deep: #00877a;
+  --rbr: #3a5bff;            /* lifted from #1e41ff for contrast on black */
+  --rbr-deep: #1e41ff;
+  --fer: #e8002d;
+  --mcl: #ff8700;
+  --field: #5c6a78;          /* every other team, muted */
+
+  /* tyres */
+  --soft: #ff3b3b;
+  --medium: #ffd23f;
+  --hard: #f1f1ec;
+  --inter: #43b02a;
+  --wet: #1e8fff;
+
+  /* timing semantics */
+  --purple: #b55cff;         /* overall best — and our MODEL colour */
+  --purple-soft: rgba(181, 92, 255, 0.14);
+  --green: #22d66b;          /* personal best / gain */
+  --amber: #ffb81c;          /* decision / vote / call */
+  --red: #ff4655;            /* loss / warning */
+
+  /* type */
+  --f-display: 'Saira Condensed', 'Arial Narrow', sans-serif;
+  --f-body: 'Saira', 'Helvetica Neue', Arial, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'SF Mono', Menlo, monospace;
+
+  /* geometry */
+  --pad-x: 84px;             /* slide side margin, matches the two reference decks */
+  --radius: 14px;
+  --radius-sm: 8px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

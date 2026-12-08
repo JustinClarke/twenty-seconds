@@ -1,0 +1,174 @@
+season,round,race,event_name,official_event_name,location,country,date,circuit_id
+2018,1,australian_grand_prix,Australian Grand Prix,FORMULA 1 2018 ROLEX AUSTRALIAN GRAND PRIX,Melbourne,Australia,2018-03-25,albert_park_circuit
+2018,2,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 2018 GULF AIR BAHRAIN GRAND PRIX,Sakhir,Bahrain,2018-04-08,bahrain_international_circuit
+2018,3,chinese_grand_prix,Chinese Grand Prix,FORMULA 1 2018 HEINEKEN CHINESE GRAND PRIX,Shanghai,China,2018-04-15,shanghai_international_circuit
+2018,4,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 2018 AZERBAIJAN GRAND PRIX,Baku,Azerbaijan,2018-04-29,baku_city_circuit
+2018,5,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 GRAN PREMIO DE ESPAÑA EMIRATES 2018,Barcelona,Spain,2018-05-13,circuit_de_barcelona_catalunya
+2018,6,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2018,Monte Carlo,Monaco,2018-05-27,circuit_de_monaco
+2018,7,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 GRAND PRIX HEINEKEN DU CANADA 2018,Montréal,Canada,2018-06-10,circuit_gilles_villeneuve
+2018,8,french_grand_prix,French Grand Prix,FORMULA 1 PIRELLI GRAND PRIX DE FRANCE 2018,Le Castellet,France,2018-06-24,circuit_paul_ricard
+2018,9,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 EYETIME GROSSER PREIS VON ÖSTERREICH 2018,Spielberg,Austria,2018-07-01,red_bull_ring
+2018,10,british_grand_prix,British Grand Prix,FORMULA 1 2018 ROLEX BRITISH GRAND PRIX,Silverstone,Great Britain,2018-07-08,silverstone_circuit
+2018,11,german_grand_prix,German Grand Prix,FORMULA 1 EMIRATES GROSSER PREIS VON DEUTSCHLAND 2018,Hockenheim,Germany,2018-07-22,hockenheimring
+2018,12,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 ROLEX MAGYAR NAGYDÍJ 2018,Budapest,Hungary,2018-07-29,hungaroring
+2018,13,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 2018 JOHNNIE WALKER BELGIAN GRAND PRIX,Spa-Francorchamps,Belgium,2018-08-26,circuit_de_spa_francorchamps
+2018,14,italian_grand_prix,Italian Grand Prix,FORMULA 1 GRAN PREMIO HEINEKEN D'ITALIA 2018,Monza,Italy,2018-09-02,autodromo_nazionale_monza
+2018,15,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 2018 SINGAPORE AIRLINES SINGAPORE GRAND PRIX,Singapore,Singapore,2018-09-16,marina_bay_street_circuit
+2018,16,russian_grand_prix,Russian Grand Prix,FORMULA 1 2018 VTB RUSSIAN GRAND PRIX,Sochi,Russia,2018-09-30,sochi_autodrom
+2018,17,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 2018 HONDA JAPANESE GRAND PRIX,Suzuka,Japan,2018-10-07,suzuka_circuit
+2018,18,united_states_grand_prix,United States Grand Prix,FORMULA 1 PIRELLI 2018 UNITED STATES GRAND PRIX,Austin,United States,2018-10-21,circuit_of_the_americas
+2018,19,mexican_grand_prix,Mexican Grand Prix,FORMULA 1 GRAN PREMIO DE MÉXICO 2018,Mexico City,Mexico,2018-10-28,autodromo_hermanos_rodriguez
+2018,20,brazilian_grand_prix,Brazilian Grand Prix,FORMULA 1 GRANDE PRÊMIO HEINEKEN DO BRASIL 2018,São Paulo,Brazil,2018-11-11,autodromo_jose_carlos_pace
+2018,21,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 2018 ETIHAD AIRWAYS ABU DHABI GRAND PRIX,Yas Marina,United Arab Emirates,2018-11-25,yas_marina_circuit
+2019,1,australian_grand_prix,Australian Grand Prix,FORMULA 1 ROLEX AUSTRALIAN GRAND PRIX 2019,Melbourne,Australia,2019-03-17,albert_park_circuit
+2019,2,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2019,Sakhir,Bahrain,2019-03-31,bahrain_international_circuit
+2019,3,chinese_grand_prix,Chinese Grand Prix,FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2019,Shanghai,China,2019-04-14,shanghai_international_circuit
+2019,4,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 SOCAR AZERBAIJAN GRAND PRIX 2019,Baku,Azerbaijan,2019-04-28,baku_city_circuit
+2019,5,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 EMIRATES GRAN PREMIO DE ESPAÑA 2019,Barcelona,Spain,2019-05-12,circuit_de_barcelona_catalunya
+2019,6,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2019,Monte Carlo,Monaco,2019-05-26,circuit_de_monaco
+2019,7,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 PIRELLI GRAND PRIX DU CANADA 2019,Montréal,Canada,2019-06-09,circuit_gilles_villeneuve
+2019,8,french_grand_prix,French Grand Prix,FORMULA 1 PIRELLI GRAND PRIX DE FRANCE 2019,Le Castellet,France,2019-06-23,circuit_paul_ricard
+2019,9,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 MYWORLD GROSSER PREIS VON ÖSTERREICH 2019,Spielberg,Austria,2019-06-30,red_bull_ring
+2019,10,british_grand_prix,British Grand Prix,FORMULA 1 ROLEX BRITISH GRAND PRIX 2019,Silverstone,Great Britain,2019-07-14,silverstone_circuit
+2019,11,german_grand_prix,German Grand Prix,FORMULA 1 MERCEDES-BENZ GROSSER PREIS VON DEUTSCHLAND 2019,Hockenheim,Germany,2019-07-28,hockenheimring
+2019,12,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 ROLEX MAGYAR NAGYDÍJ 2019,Budapest,Hungary,2019-08-04,hungaroring
+2019,13,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 JOHNNIE WALKER BELGIAN GRAND PRIX 2019,Spa-Francorchamps,Belgium,2019-09-01,circuit_de_spa_francorchamps
+2019,14,italian_grand_prix,Italian Grand Prix,FORMULA 1 GRAN PREMIO HEINEKEN D'ITALIA 2019,Monza,Italy,2019-09-08,autodromo_nazionale_monza
+2019,15,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2019,Singapore,Singapore,2019-09-22,marina_bay_street_circuit
+2019,16,russian_grand_prix,Russian Grand Prix,FORMULA 1 VTB RUSSIAN GRAND PRIX 2019,Sochi,Russia,2019-09-29,sochi_autodrom
+2019,17,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 JAPANESE GRAND PRIX 2019,Suzuka,Japan,2019-10-13,suzuka_circuit
+2019,18,mexican_grand_prix,Mexican Grand Prix,FORMULA 1 GRAN PREMIO DE MÉXICO 2019,Mexico City,Mexico,2019-10-27,autodromo_hermanos_rodriguez
+2019,19,united_states_grand_prix,United States Grand Prix,FORMULA 1 EMIRATES UNITED STATES GRAND PRIX 2019,Austin,United States,2019-11-03,circuit_of_the_americas
+2019,20,brazilian_grand_prix,Brazilian Grand Prix,FORMULA 1 HEINEKEN GRANDE PRÊMIO DO BRASIL 2019,São Paulo,Brazil,2019-11-17,autodromo_jose_carlos_pace
+2019,21,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2019,Yas Island,Abu Dhabi,2019-12-01,yas_marina_circuit
+2020,1,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 ROLEX GROSSER PREIS VON ÖSTERREICH 2020,Spielberg,Austria,2020-07-05,red_bull_ring
+2020,2,styrian_grand_prix,Styrian Grand Prix,FORMULA 1 PIRELLI GROSSER PREIS DER STEIERMARK 2020,Spielberg,Austria,2020-07-12,red_bull_ring
+2020,3,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 ARAMCO MAGYAR NAGYDÍJ 2020,Budapest,Hungary,2020-07-19,hungaroring
+2020,4,british_grand_prix,British Grand Prix,FORMULA 1 PIRELLI BRITISH GRAND PRIX 2020,Silverstone,Great Britain,2020-08-02,silverstone_circuit
+2020,5,70th_anniversary_grand_prix,70th Anniversary Grand Prix,EMIRATES FORMULA 1 70TH ANNIVERSARY GRAND PRIX 2020,Silverstone,Great Britain,2020-08-09,silverstone_circuit
+2020,6,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 ARAMCO GRAN PREMIO DE ESPAÑA 2020,Barcelona,Spain,2020-08-16,circuit_de_barcelona_catalunya
+2020,7,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 ROLEX BELGIAN GRAND PRIX 2020,Spa-Francorchamps,Belgium,2020-08-30,circuit_de_spa_francorchamps
+2020,8,italian_grand_prix,Italian Grand Prix,FORMULA 1 GRAN PREMIO HEINEKEN D’ITALIA 2020,Monza,Italy,2020-09-06,autodromo_nazionale_monza
+2020,9,tuscan_grand_prix,Tuscan Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO DELLA TOSCANA FERRARI 1000 2020,Mugello,Italy,2020-09-13,autodromo_internazionale_del_mugello
+2020,10,russian_grand_prix,Russian Grand Prix,FORMULA 1 VTB RUSSIAN GRAND PRIX 2020,Sochi,Russia,2020-09-27,sochi_autodrom
+2020,11,eifel_grand_prix,Eifel Grand Prix,FORMULA 1 ARAMCO GROSSER PREIS DER EIFEL 2020,Nürburgring,Germany,2020-10-11,n_rburgring
+2020,12,portuguese_grand_prix,Portuguese Grand Prix,FORMULA 1 HEINEKEN GRANDE PRÉMIO DE PORTUGAL 2020,Portimão,Portugal,2020-10-25,autodromo_internacional_do_algarve
+2020,13,emilia_romagna_grand_prix,Emilia Romagna Grand Prix,FORMULA 1 EMIRATES GRAN PREMIO DELL'EMILIA ROMAGNA 2020,Imola,Italy,2020-11-01,autodromo_enzo_e_dino_ferrari
+2020,14,turkish_grand_prix,Turkish Grand Prix,FORMULA 1 DHL TURKISH GRAND PRIX 2020,Istanbul,Turkey,2020-11-15,istanbul_park
+2020,15,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2020,Sakhir,Bahrain,2020-11-29,bahrain_international_circuit
+2020,16,sakhir_grand_prix,Sakhir Grand Prix,FORMULA 1 ROLEX SAKHIR GRAND PRIX 2020,Sakhir,Bahrain,2020-12-06,bahrain_international_circuit_outer
+2020,17,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2020,Yas Island,Abu Dhabi,2020-12-13,yas_marina_circuit
+2021,1,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2021,Sakhir,Bahrain,2021-03-28,bahrain_international_circuit
+2021,2,emilia_romagna_grand_prix,Emilia Romagna Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO DEL MADE IN ITALY E DELL'EMILIA ROMAGNA 2021,Imola,Italy,2021-04-18,autodromo_enzo_e_dino_ferrari
+2021,3,portuguese_grand_prix,Portuguese Grand Prix,FORMULA 1 HEINEKEN GRANDE PRÉMIO DE PORTUGAL 2021,Portimão,Portugal,2021-05-02,autodromo_internacional_do_algarve
+2021,4,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 ARAMCO GRAN PREMIO DE ESPAÑA 2021,Barcelona,Spain,2021-05-09,circuit_de_barcelona_catalunya
+2021,5,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2021,Monte Carlo,Monaco,2021-05-23,circuit_de_monaco
+2021,6,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 AZERBAIJAN GRAND PRIX 2021,Baku,Azerbaijan,2021-06-06,baku_city_circuit
+2021,7,french_grand_prix,French Grand Prix,FORMULA 1 EMIRATES GRAND PRIX DE FRANCE 2021,Le Castellet,France,2021-06-20,circuit_paul_ricard
+2021,8,styrian_grand_prix,Styrian Grand Prix,FORMULA 1 BWT GROSSER PREIS DER STEIERMARK 2021,Spielberg,Austria,2021-06-27,red_bull_ring
+2021,9,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 BWT GROSSER PREIS VON ÖSTERREICH 2021,Spielberg,Austria,2021-07-04,red_bull_ring
+2021,10,british_grand_prix,British Grand Prix,FORMULA 1 PIRELLI BRITISH GRAND PRIX 2021,Silverstone,Great Britain,2021-07-18,silverstone_circuit
+2021,11,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 ROLEX MAGYAR NAGYDÍJ 2021,Budapest,Hungary,2021-08-01,hungaroring
+2021,12,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 ROLEX BELGIAN GRAND PRIX 2021,Spa-Francorchamps,Belgium,2021-08-29,circuit_de_spa_francorchamps
+2021,13,dutch_grand_prix,Dutch Grand Prix,FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2021,Zandvoort,Netherlands,2021-09-05,circuit_zandvoort
+2021,14,italian_grand_prix,Italian Grand Prix,FORMULA 1 HEINEKEN GRAN PREMIO D’ITALIA 2021,Monza,Italy,2021-09-12,autodromo_nazionale_monza
+2021,15,russian_grand_prix,Russian Grand Prix,FORMULA 1 VTB RUSSIAN GRAND PRIX 2021,Sochi,Russia,2021-09-26,sochi_autodrom
+2021,16,turkish_grand_prix,Turkish Grand Prix,FORMULA 1 ROLEX TURKISH GRAND PRIX 2021,Istanbul,Turkey,2021-10-10,istanbul_park
+2021,17,united_states_grand_prix,United States Grand Prix,FORMULA 1 ARAMCO UNITED STATES GRAND PRIX 2021,Austin,United States,2021-10-24,circuit_of_the_americas
+2021,18,mexico_city_grand_prix,Mexico City Grand Prix,FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2021,Mexico City,Mexico,2021-11-07,autodromo_hermanos_rodriguez
+2021,19,são_paulo_grand_prix,São Paulo Grand Prix,FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2021,São Paulo,Brazil,2021-11-14,autodromo_jose_carlos_pace
+2021,20,qatar_grand_prix,Qatar Grand Prix,FORMULA 1 OOREDOO QATAR GRAND PRIX 2021,Lusail,Qatar,2021-11-21,lusail_international_circuit
+2021,21,saudi_arabian_grand_prix,Saudi Arabian Grand Prix,FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2021,Jeddah,Saudi Arabia,2021-12-05,jeddah_corniche_circuit
+2021,22,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2021,Yas Island,Abu Dhabi,2021-12-12,yas_marina_circuit
+2022,1,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2022,Sakhir,Bahrain,2022-03-20,bahrain_international_circuit
+2022,2,saudi_arabian_grand_prix,Saudi Arabian Grand Prix,FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2022,Jeddah,Saudi Arabia,2022-03-27,jeddah_corniche_circuit
+2022,3,australian_grand_prix,Australian Grand Prix,FORMULA 1 HEINEKEN AUSTRALIAN GRAND PRIX 2022,Melbourne,Australia,2022-04-10,albert_park_circuit
+2022,4,emilia_romagna_grand_prix,Emilia Romagna Grand Prix,FORMULA 1 ROLEX GRAN PREMIO DEL MADE IN ITALY E DELL'EMILIA-ROMAGNA 2022,Imola,Italy,2022-04-24,autodromo_enzo_e_dino_ferrari
+2022,5,miami_grand_prix,Miami Grand Prix,FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX 2022,Miami,United States,2022-05-08,miami_international_autodrome
+2022,6,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO DE ESPAÑA 2022,Barcelona,Spain,2022-05-22,circuit_de_barcelona_catalunya
+2022,7,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2022,Monaco,Monaco,2022-05-29,circuit_de_monaco
+2022,8,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 AZERBAIJAN GRAND PRIX 2022,Baku,Azerbaijan,2022-06-12,baku_city_circuit
+2022,9,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 AWS GRAND PRIX DU CANADA 2022,Montréal,Canada,2022-06-19,circuit_gilles_villeneuve
+2022,10,british_grand_prix,British Grand Prix,FORMULA 1 LENOVO BRITISH GRAND PRIX 2022,Silverstone,Great Britain,2022-07-03,silverstone_circuit
+2022,11,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 ROLEX GROSSER PREIS VON ÖSTERREICH 2022,Spielberg,Austria,2022-07-10,red_bull_ring
+2022,12,french_grand_prix,French Grand Prix,FORMULA 1 LENOVO GRAND PRIX DE FRANCE 2022,Le Castellet,France,2022-07-24,circuit_paul_ricard
+2022,13,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 ARAMCO MAGYAR NAGYDÍJ 2022,Budapest,Hungary,2022-07-31,hungaroring
+2022,14,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 ROLEX BELGIAN GRAND PRIX 2022,Spa-Francorchamps,Belgium,2022-08-28,circuit_de_spa_francorchamps
+2022,15,dutch_grand_prix,Dutch Grand Prix,FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2022,Zandvoort,Netherlands,2022-09-04,circuit_zandvoort
+2022,16,italian_grand_prix,Italian Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2022,Monza,Italy,2022-09-11,autodromo_nazionale_monza
+2022,17,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2022,Marina Bay,Singapore,2022-10-02,marina_bay_street_circuit
+2022,18,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 HONDA JAPANESE GRAND PRIX 2022,Suzuka,Japan,2022-10-09,suzuka_circuit
+2022,19,united_states_grand_prix,United States Grand Prix,FORMULA 1 ARAMCO UNITED STATES GRAND PRIX 2022,Austin,United States,2022-10-23,circuit_of_the_americas
+2022,20,mexico_city_grand_prix,Mexico City Grand Prix,FORMULA 1 HEINEKEN GRAN PREMIO DE LA CIUDAD DE MÉXICO 2022,Mexico City,Mexico,2022-10-30,autodromo_hermanos_rodriguez
+2022,21,são_paulo_grand_prix,São Paulo Grand Prix,FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2022,São Paulo,Brazil,2022-11-13,autodromo_jose_carlos_pace
+2022,22,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2022,Yas Island,Abu Dhabi,2022-11-20,yas_marina_circuit
+2023,1,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2023,Sakhir,Bahrain,2023-03-05,bahrain_international_circuit
+2023,2,saudi_arabian_grand_prix,Saudi Arabian Grand Prix,FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2023,Jeddah,Saudi Arabia,2023-03-19,jeddah_corniche_circuit
+2023,3,australian_grand_prix,Australian Grand Prix,FORMULA 1 ROLEX AUSTRALIAN GRAND PRIX 2023,Melbourne,Australia,2023-04-02,albert_park_circuit
+2023,4,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 AZERBAIJAN GRAND PRIX 2023,Baku,Azerbaijan,2023-04-30,baku_city_circuit
+2023,5,miami_grand_prix,Miami Grand Prix,FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX 2023,Miami,United States,2023-05-07,miami_international_autodrome
+2023,6,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2023,Monaco,Monaco,2023-05-28,circuit_de_monaco
+2023,7,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 AWS GRAN PREMIO DE ESPAÑA 2023,Barcelona,Spain,2023-06-04,circuit_de_barcelona_catalunya
+2023,8,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 PIRELLI GRAND PRIX DU CANADA 2023,Montréal,Canada,2023-06-18,circuit_gilles_villeneuve
+2023,9,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 ROLEX GROSSER PREIS VON ÖSTERREICH 2023,Spielberg,Austria,2023-07-02,red_bull_ring
+2023,10,british_grand_prix,British Grand Prix,FORMULA 1 ARAMCO BRITISH GRAND PRIX 2023,Silverstone,Great Britain,2023-07-09,silverstone_circuit
+2023,11,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 QATAR AIRWAYS HUNGARIAN GRAND PRIX 2023,Budapest,Hungary,2023-07-23,hungaroring
+2023,12,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2023,Spa-Francorchamps,Belgium,2023-07-30,circuit_de_spa_francorchamps
+2023,13,dutch_grand_prix,Dutch Grand Prix,FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2023,Zandvoort,Netherlands,2023-08-27,circuit_zandvoort
+2023,14,italian_grand_prix,Italian Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2023 ,Monza,Italy,2023-09-03,autodromo_nazionale_monza
+2023,15,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2023 ,Marina Bay,Singapore,2023-09-17,marina_bay_street_circuit
+2023,16,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 LENOVO JAPANESE GRAND PRIX 2023 ,Suzuka,Japan,2023-09-24,suzuka_circuit
+2023,17,qatar_grand_prix,Qatar Grand Prix,FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2023,Lusail,Qatar,2023-10-08,lusail_international_circuit
+2023,18,united_states_grand_prix,United States Grand Prix,FORMULA 1 LENOVO UNITED STATES GRAND PRIX 2023,Austin,United States,2023-10-22,circuit_of_the_americas
+2023,19,mexico_city_grand_prix,Mexico City Grand Prix,FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2023,Mexico City,Mexico,2023-10-29,autodromo_hermanos_rodriguez
+2023,20,são_paulo_grand_prix,São Paulo Grand Prix,FORMULA 1 ROLEX GRANDE PRÊMIO DE SÃO PAULO 2023,São Paulo,Brazil,2023-11-05,autodromo_jose_carlos_pace
+2023,21,las_vegas_grand_prix,Las Vegas Grand Prix,FORMULA 1 HEINEKEN SILVER LAS VEGAS GRAND PRIX 2023,Las Vegas,United States,2023-11-18,las_vegas_street_circuit
+2023,22,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2023 ,Yas Island,Abu Dhabi,2023-11-26,yas_marina_circuit
+2024,1,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2024,Sakhir,Bahrain,2024-03-02,bahrain_international_circuit
+2024,2,saudi_arabian_grand_prix,Saudi Arabian Grand Prix,FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2024,Jeddah,Saudi Arabia,2024-03-09,jeddah_corniche_circuit
+2024,3,australian_grand_prix,Australian Grand Prix,FORMULA 1 ROLEX AUSTRALIAN GRAND PRIX 2024,Melbourne,Australia,2024-03-24,albert_park_circuit
+2024,4,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 MSC CRUISES JAPANESE GRAND PRIX 2024,Suzuka,Japan,2024-04-07,suzuka_circuit
+2024,5,chinese_grand_prix,Chinese Grand Prix,FORMULA 1 LENOVO CHINESE GRAND PRIX 2024,Shanghai,China,2024-04-21,shanghai_international_circuit
+2024,6,miami_grand_prix,Miami Grand Prix,FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX 2024,Miami,United States,2024-05-05,miami_international_autodrome
+2024,7,emilia_romagna_grand_prix,Emilia Romagna Grand Prix,FORMULA 1 MSC CRUISES GRAN PREMIO DEL MADE IN ITALY E DELL'EMILIA-ROMAGNA 2024,Imola,Italy,2024-05-19,autodromo_enzo_e_dino_ferrari
+2024,8,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 GRAND PRIX DE MONACO 2024,Monaco,Monaco,2024-05-26,circuit_de_monaco
+2024,9,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 AWS GRAND PRIX DU CANADA 2024,Montréal,Canada,2024-06-09,circuit_gilles_villeneuve
+2024,10,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 ARAMCO GRAN PREMIO DE ESPAÑA 2024,Barcelona,Spain,2024-06-23,circuit_de_barcelona_catalunya
+2024,11,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2024,Spielberg,Austria,2024-06-30,red_bull_ring
+2024,12,british_grand_prix,British Grand Prix,FORMULA 1 QATAR AIRWAYS BRITISH GRAND PRIX 2024,Silverstone,United Kingdom,2024-07-07,silverstone_circuit
+2024,13,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 HUNGARIAN GRAND PRIX 2024,Budapest,Hungary,2024-07-21,hungaroring
+2024,14,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 ROLEX BELGIAN GRAND PRIX 2024,Spa-Francorchamps,Belgium,2024-07-28,circuit_de_spa_francorchamps
+2024,15,dutch_grand_prix,Dutch Grand Prix,FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2024,Zandvoort,Netherlands,2024-08-25,circuit_zandvoort
+2024,16,italian_grand_prix,Italian Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2024,Monza,Italy,2024-09-01,autodromo_nazionale_monza
+2024,17,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2024,Baku,Azerbaijan,2024-09-15,baku_city_circuit
+2024,18,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2024,Marina Bay,Singapore,2024-09-22,marina_bay_street_circuit
+2024,19,united_states_grand_prix,United States Grand Prix,FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2024,Austin,United States,2024-10-20,circuit_of_the_americas
+2024,20,mexico_city_grand_prix,Mexico City Grand Prix,FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2024,Mexico City,Mexico,2024-10-27,autodromo_hermanos_rodriguez
+2024,21,são_paulo_grand_prix,São Paulo Grand Prix,FORMULA 1 LENOVO GRANDE PRÊMIO DE SÃO PAULO 2024,São Paulo,Brazil,2024-11-03,autodromo_jose_carlos_pace
+2024,22,las_vegas_grand_prix,Las Vegas Grand Prix,FORMULA 1 HEINEKEN SILVER LAS VEGAS GRAND PRIX 2024,Las Vegas,United States,2024-11-23,las_vegas_street_circuit
+2024,23,qatar_grand_prix,Qatar Grand Prix,FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2024,Lusail,Qatar,2024-12-01,lusail_international_circuit
+2024,24,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2024,Yas Island,United Arab Emirates,2024-12-08,yas_marina_circuit
+2025,1,australian_grand_prix,Australian Grand Prix,FORMULA 1 LOUIS VUITTON AUSTRALIAN GRAND PRIX 2025,Melbourne,Australia,2025-03-16,albert_park_circuit
+2025,2,chinese_grand_prix,Chinese Grand Prix,FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2025,Shanghai,China,2025-03-23,shanghai_international_circuit
+2025,3,japanese_grand_prix,Japanese Grand Prix,FORMULA 1 LENOVO JAPANESE GRAND PRIX 2025 ,Suzuka,Japan,2025-04-06,suzuka_circuit
+2025,4,bahrain_grand_prix,Bahrain Grand Prix,FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2025,Sakhir,Bahrain,2025-04-13,bahrain_international_circuit
+2025,5,saudi_arabian_grand_prix,Saudi Arabian Grand Prix,FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2025,Jeddah,Saudi Arabia,2025-04-20,jeddah_corniche_circuit
+2025,6,miami_grand_prix,Miami Grand Prix,FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX 2025,Miami Gardens,United States,2025-05-04,miami_international_autodrome
+2025,7,emilia_romagna_grand_prix,Emilia Romagna Grand Prix,FORMULA 1 AWS GRAN PREMIO DEL MADE IN ITALY E DELL'EMILIA-ROMAGNA 2025,Imola,Italy,2025-05-18,autodromo_enzo_e_dino_ferrari
+2025,8,monaco_grand_prix,Monaco Grand Prix,FORMULA 1 TAG HEUER GRAND PRIX DE MONACO 2025,Monaco,Monaco,2025-05-25,circuit_de_monaco
+2025,9,spanish_grand_prix,Spanish Grand Prix,FORMULA 1 ARAMCO GRAN PREMIO DE ESPAÑA 2025,Barcelona,Spain,2025-06-01,circuit_de_barcelona_catalunya
+2025,10,canadian_grand_prix,Canadian Grand Prix,FORMULA 1 PIRELLI GRAND PRIX DU CANADA 2025,Montréal,Canada,2025-06-15,circuit_gilles_villeneuve
+2025,11,austrian_grand_prix,Austrian Grand Prix,FORMULA 1 MSC CRUISES AUSTRIAN GRAND PRIX 2025,Spielberg,Austria,2025-06-29,red_bull_ring
+2025,12,british_grand_prix,British Grand Prix,FORMULA 1 QATAR AIRWAYS BRITISH GRAND PRIX 2025,Silverstone,United Kingdom,2025-07-06,silverstone_circuit
+2025,13,belgian_grand_prix,Belgian Grand Prix,FORMULA 1 MOËT & CHANDON BELGIAN GRAND PRIX 2025,Spa-Francorchamps,Belgium,2025-07-27,circuit_de_spa_francorchamps
+2025,14,hungarian_grand_prix,Hungarian Grand Prix,FORMULA 1 LENOVO HUNGARIAN GRAND PRIX 2025,Budapest,Hungary,2025-08-03,hungaroring
+2025,15,dutch_grand_prix,Dutch Grand Prix,FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2025,Zandvoort,Netherlands,2025-08-31,circuit_zandvoort
+2025,16,italian_grand_prix,Italian Grand Prix,FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2025,Monza,Italy,2025-09-07,autodromo_nazionale_monza
+2025,17,azerbaijan_grand_prix,Azerbaijan Grand Prix,FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2025,Baku,Azerbaijan,2025-09-21,baku_city_circuit
+2025,18,singapore_grand_prix,Singapore Grand Prix,FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2025,Marina Bay,Singapore,2025-10-05,marina_bay_street_circuit
+2025,19,united_states_grand_prix,United States Grand Prix,FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX 2025,Austin,United States,2025-10-19,circuit_of_the_americas
+2025,20,mexico_city_grand_prix,Mexico City Grand Prix,FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2025,Mexico City,Mexico,2025-10-26,autodromo_hermanos_rodriguez
+2025,21,são_paulo_grand_prix,São Paulo Grand Prix,FORMULA 1 MSC CRUISES GRANDE PRÊMIO DE SÃO PAULO 2025,São Paulo,Brazil,2025-11-09,autodromo_jose_carlos_pace
+2025,22,las_vegas_grand_prix,Las Vegas Grand Prix,FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2025,Las Vegas,United States,2025-11-22,las_vegas_street_circuit
+2025,23,qatar_grand_prix,Qatar Grand Prix,FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2025,Lusail,Qatar,2025-11-30,lusail_international_circuit
+2025,24,abu_dhabi_grand_prix,Abu Dhabi Grand Prix,FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2025,Yas Island,United Arab Emirates,2025-12-07,yas_marina_circuit

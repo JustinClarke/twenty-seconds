@@ -1,0 +1,18 @@
+.a2 { display: flex; flex-direction: column; gap: 16px; flex: 1; min-height: 0; }
+.a2__top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; align-items: center; height: 100%; }
+.a2__svg text { font-family: var(--f-mono); font-size: 14px; fill: var(--dim); }
+.a2__pts { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 20px; line-height: 1.25; color: var(--text-2); }
+.a2__pts b { color: var(--text); font-weight: 600; }
+.a2__pts li::before { content: '▸ '; color: var(--purple); }
+.a2__tbl { width: 100%; border-collapse: collapse; font-size: 20px; }
+.a2__tbl th { text-align: left; font-family: var(--f-mono); font-weight: 400; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); padding: 0 12px 8px; border-bottom: 1px solid var(--line-2); white-space: nowrap; }
+.a2__tbl td { padding: 4px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.a2__tbl td.n { font-family: var(--f-mono); text-align: right; white-space: nowrap; }
+.a2__tbl th.n { text-align: right; }
+.a2__name { font-family: var(--f-mono); font-size: 17px; color: var(--text); }
+.a2__pred { color: var(--text-2); font-size: 19px; line-height: 1.15; }
+.a2__bar { position: relative; height: 22px; background: var(--ink-3); border-radius: 4px; min-width: 250px; margin-right: 6px; }
+.a2__bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: linear-gradient(90deg, rgba(181,92,255,0.5), var(--purple)); }
+.a2__bar span { position: absolute; left: 10px; top: 0; line-height: 22px; font-family: var(--f-mono); font-size: 14px; color: #fff; text-shadow: 0 0 4px #000; }
+.a2__good { color: var(--green); }
+.a2__tag { font-family: var(--f-mono); font-size: 12px; color: var(--dim); display: block; letter-spacing: 0.06em; }

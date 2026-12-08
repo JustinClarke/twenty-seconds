@@ -1,0 +1,7 @@
+.call-again__risk { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 20px 24px; border-radius: 14px; background: linear-gradient(180deg, rgba(34,26,10,0.9), rgba(14,12,9,0.94)); border: 1px solid rgba(255,184,28,0.45); }
+.call-again__risk-h { font-family: var(--f-mono); font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); }
+.call-again__risk-r { display: flex; flex-direction: column; gap: 2px; font-size: 26px; line-height: 1.2; }
+.call-again__risk-r b { font-family: var(--f-display); font-style: italic; font-size: 30px; }
+.call-again__risk-r.stay b { color: var(--text-2); }
+.call-again__risk-r.pit b { color: var(--green); }
+.call-again__risk-r span { color: var(--text); }

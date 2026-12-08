@@ -1,0 +1,27 @@
+.fq__cards { display: flex; gap: 28px; width: 100%; align-items: stretch; }
+.fq__card {
+  flex: 1; min-width: 0; position: relative; display: flex; flex-direction: column; padding: 22px 26px 20px;
+  background: linear-gradient(180deg, rgba(20,27,35,0.94), rgba(12,16,22,0.96));
+  border: 1px solid var(--line); border-top: 5px solid var(--merc); border-radius: var(--radius);
+  box-shadow: 0 30px 60px -30px rgba(0,0,0,0.8), inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.fq__chap { display: flex; align-items: center; gap: 12px; font-family: var(--f-mono); font-size: 17px; letter-spacing: 0.16em; color: var(--merc); text-transform: uppercase; }
+.fq__chap .n { background: var(--merc); color: var(--ink-0); padding: 2px 9px; border-radius: 4px; font-weight: 700; transform: skewX(-12deg); }
+.fq__icon { height: 100px; margin: 14px 0 12px; display: flex; align-items: center; }
+.fq__icon svg { height: 100%; width: auto; max-width: 100%; overflow: visible; }
+.fq__q { font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 46px; line-height: 1.02; margin: 0 0 14px; min-height: 94px; }
+.fq__role { font-family: var(--f-mono); font-size: 17px; letter-spacing: 0.1em; color: var(--dim); text-transform: uppercase; }
+.fq__role b { display: block; margin-top: 4px; color: var(--amber); font-weight: 400; font-size: 18px; letter-spacing: 0.04em; white-space: nowrap; }
+.fq__rule { height: 1px; background: var(--line-2); margin: 14px 0 12px; }
+.fq__data-l { font-family: var(--f-mono); font-size: 14px; letter-spacing: 0.16em; color: var(--dim); text-transform: uppercase; margin-bottom: 6px; }
+.fq__data { font-family: var(--f-mono); font-size: 19px; line-height: 1.4; color: var(--text); }
+.fq__data span { color: var(--text-2); }
+
+.fq__bar {
+  margin-top: 20px; display: grid; grid-template-columns: 660px 1fr; gap: 48px; align-items: center; padding: 16px 36px 14px;
+  background: linear-gradient(90deg, rgba(255,184,28,0.14), rgba(10,14,19,0.94) 45%); border: 1px solid rgba(255,184,28,0.4); border-left: 6px solid var(--amber); border-radius: 12px;
+}
+.fq__bar-t { font-size: 30px; line-height: 1.18; color: var(--text); }
+.fq__bar-t small { display: block; font-family: var(--f-mono); font-size: 16px; letter-spacing: 0.14em; color: var(--amber); text-transform: uppercase; margin-bottom: 8px; }
+.fq__bar-t b { color: var(--amber); font-weight: 600; }
+.fq__gauge text { font-family: var(--f-mono); }

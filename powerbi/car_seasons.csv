@@ -1,0 +1,33 @@
+season,team,meanPaceS,races
+2018,Ferrari,-1.31,21
+2019,Ferrari,-1.309,20
+2020,Ferrari,0.171,15
+2021,Ferrari,-0.456,20
+2022,Ferrari,-1.117,21
+2023,Ferrari,-0.365,22
+2024,Ferrari,-0.747,22
+2025,Ferrari,-0.439,23
+2018,McLaren,0.744,21
+2019,McLaren,0.084,20
+2020,McLaren,-0.118,16
+2021,McLaren,-0.205,20
+2022,McLaren,0.226,21
+2023,McLaren,-0.144,22
+2024,McLaren,-0.807,23
+2025,McLaren,-0.993,23
+2018,Mercedes,-1.354,21
+2019,Mercedes,-1.463,20
+2020,Mercedes,-1.273,16
+2021,Mercedes,-1.032,20
+2022,Mercedes,-0.722,21
+2023,Mercedes,-0.417,22
+2024,Mercedes,-0.592,23
+2025,Mercedes,-0.335,23
+2018,Red Bull Racing,-1.325,20
+2019,Red Bull Racing,-0.84,20
+2020,Red Bull Racing,-0.704,16
+2021,Red Bull Racing,-1.086,20
+2022,Red Bull Racing,-1.207,21
+2023,Red Bull Racing,-0.872,22
+2024,Red Bull Racing,-0.767,23
+2025,Red Bull Racing,-0.328,23

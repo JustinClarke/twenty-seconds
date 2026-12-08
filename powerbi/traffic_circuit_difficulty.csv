@@ -1,0 +1,33 @@
+circuit_key,circuit_name,raceCount,races,swapsPerRace,swapsPer100Laps,validLaps,overtakeRank,meanTaxInTrafficS,meanTaxAllLapsS,trafficLapShare,trafficRank,isHungaroring
+circuit_de_monaco,Circuit de Monaco,7,7,6.143,8.704,494,1,0.331,0.116,0.35,8,False
+autodromo_internazionale_del_mugello,Autodromo Internazionale del Mugello,1,1,16.0,36.364,44,2,0.331,0.091,0.274,27,False
+hungaroring,Hungaroring,8,8,25.25,38.403,526,3,0.331,0.094,0.283,24,True
+albert_park_circuit,Albert Park Circuit,5,6,18.0,40.149,269,4,0.331,0.105,0.316,17,False
+marina_bay_street_circuit,Marina Bay Street Circuit,6,6,22.5,44.118,306,5,0.331,0.114,0.345,9,False
+circuit_gilles_villeneuve,Circuit Gilles Villeneuve,6,6,27.5,45.833,360,6,0.331,0.105,0.317,16,False
+istanbul_park,Istanbul Park,2,2,25.0,46.729,107,7,0.331,0.068,0.206,32,False
+autodromo_enzo_e_dino_ferrari,Autodromo Enzo e Dino Ferrari,5,5,25.0,47.893,261,8,0.331,0.108,0.325,14,False
+autodromo_hermanos_rodriguez,Autodromo Hermanos Rodriguez,7,7,31.286,49.66,441,9,0.331,0.081,0.244,29,False
+lusail_international_circuit,Lusail International Circuit,4,4,25.0,51.546,194,10,0.331,0.113,0.341,11,False
+bahrain_international_circuit_outer,Bahrain International Circuit (outer),1,1,33.0,51.562,64,11,0.331,0.132,0.397,2,False
+circuit_de_barcelona_catalunya,Circuit de Barcelona-Catalunya,8,8,31.125,52.092,478,12,0.331,0.088,0.265,28,False
+n_rburgring,Nürburgring,1,1,24.0,52.174,46,13,0.331,0.112,0.337,12,False
+circuit_zandvoort,Circuit Zandvoort,5,5,32.0,53.333,300,14,0.331,0.122,0.368,6,False
+silverstone_circuit,Silverstone Circuit,9,9,23.111,53.886,386,15,0.331,0.127,0.383,3,False
+red_bull_ring,Red Bull Ring,10,10,36.5,58.029,629,16,0.331,0.099,0.3,22,False
+autodromo_nazionale_monza,Autodromo Nazionale Monza,8,7,26.571,59.236,314,17,0.331,0.126,0.381,5,False
+sochi_autodrom,Sochi Autodrom,4,4,28.0,59.574,188,18,0.331,0.103,0.31,18,False
+autodromo_internacional_do_algarve,Autodromo Internacional do Algarve,2,2,37.0,60.163,123,19,0.331,0.102,0.31,19,False
+miami_international_autodrome,Miami International Autodrome,3,4,30.0,62.5,192,20,0.331,0.135,0.407,1,False
+shanghai_international_circuit,Shanghai International Circuit,3,4,31.25,63.776,196,21,0.331,0.078,0.236,31,False
+suzuka_circuit,Suzuka Circuit,6,6,28.167,64.751,261,22,0.331,0.1,0.303,21,False
+baku_city_circuit,Baku City Circuit,7,7,27.286,65.411,292,23,0.331,0.106,0.319,15,False
+jeddah_corniche_circuit,Jeddah Corniche Circuit,5,5,25.2,66.316,190,24,0.331,0.116,0.351,7,False
+yas_marina_circuit,Yas Marina Circuit,8,8,34.25,66.667,411,25,0.331,0.093,0.28,25,False
+autodromo_jose_carlos_pace,Autodromo Jose Carlos Pace,7,7,39.857,67.554,413,26,0.331,0.109,0.331,13,False
+circuit_of_the_americas,Circuit of the Americas,7,7,34.0,67.806,351,27,0.331,0.081,0.244,30,False
+bahrain_international_circuit,Bahrain International Circuit,7,8,34.125,68.593,398,28,0.331,0.092,0.279,26,False
+circuit_paul_ricard,Circuit Paul Ricard,4,4,33.25,72.678,183,29,0.331,0.101,0.306,20,False
+circuit_de_spa_francorchamps,Circuit de Spa-Francorchamps,7,7,31.143,79.273,275,30,0.331,0.113,0.342,10,False
+hockenheimring,Hockenheimring,2,2,43.0,96.629,89,31,0.331,0.097,0.292,23,False
+las_vegas_street_circuit,Las Vegas Street Circuit,3,3,48.333,112.403,129,32,0.331,0.126,0.382,4,False

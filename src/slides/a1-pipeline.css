@@ -1,0 +1,51 @@
+/* logo strip, top-right at title height */
+.a1__logos { position: absolute; top: 52px; right: var(--pad-x); display: flex; align-items: center; gap: 36px; z-index: 2; }
+.a1__logos img { width: auto; display: block; object-fit: contain; }
+
+/* ---------- pipeline grid: 5 stages across, a branch down to "present" ---------- */
+.pl {
+  height: 100%; display: grid; padding: 18px 6px 6px;
+  grid-template-columns: 1fr 84px 1fr 84px 1fr 84px 1fr 84px 1fr;
+  grid-template-rows: auto 64px auto;
+  grid-template-areas:
+    "s0 a0 s1 a1 s2 a2 s3 a3 s4"
+    ".  .  .  .  a5 .  .  .  . "
+    ".  .  .  .  s5 s5 s5 s5 s5";
+  align-content: center;
+}
+
+.pl__card {
+  --c: #888;
+  position: relative; min-width: 0;
+  background: rgba(14, 19, 26, 0.92);
+  border: 1.5px solid color-mix(in srgb, var(--c) 45%, transparent);
+  border-top: 5px solid var(--c);
+  border-radius: 12px; padding: 18px 20px 20px;
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease), box-shadow 0.6s var(--ease), border-color 0.6s;
+}
+.pl__card.off { opacity: 0; transform: translateY(18px); }
+.pl__card.now { border-color: var(--c); box-shadow: 0 0 0 1px var(--c), 0 0 48px color-mix(in srgb, var(--c) 35%, transparent); }
+.pl__n { font-family: var(--f-mono); font-size: 15px; letter-spacing: 0.08em; color: var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl__verb { font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 44px; line-height: 1.05; color: var(--text); margin: 8px 0 6px; white-space: nowrap; }
+.pl__big { font-family: var(--f-mono); font-size: 19px; color: var(--text-2); margin-bottom: 12px; }
+.pl__big b { font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: 50px; color: var(--c); margin-right: 4px; }
+.pl__card ul { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line-2); }
+.pl__card li { font-family: var(--f-mono); font-size: 16px; line-height: 1.5; color: var(--text-2); }
+
+/* "present" sits wide under the right half: lay it out across */
+.pl__card.wide { display: grid; grid-template-columns: auto auto 1fr; column-gap: 40px; align-items: end; }
+.pl__card.wide .pl__n { grid-column: 1 / -1; }
+.pl__card.wide .pl__verb, .pl__card.wide .pl__big { margin: 0; }
+.pl__card.wide ul { border-top: 0; border-left: 1px solid var(--line-2); padding: 0 0 0 28px; }
+
+/* connectors */
+.pl__link { --c: #888; position: relative; display: flex; align-items: center; justify-content: center; transition: opacity 0.5s var(--ease) 0.15s; }
+.pl__link.off { opacity: 0; }
+.pl__link i { position: absolute; left: 8px; right: 8px; top: 50%; height: 3px; background: var(--c); border-radius: 2px; }
+.pl__link i::after { content: ''; position: absolute; right: -2px; top: -6px; border: 7.5px solid transparent; border-left: 11px solid var(--c); border-right: 0; }
+.pl__link span { position: relative; top: -22px; font-family: var(--f-mono); font-size: 13px; color: var(--text-2); white-space: nowrap; background: rgba(10, 8, 18, 0.85); padding: 0 4px; }
+.pl__link.down i { left: 50%; right: auto; top: 4px; bottom: 6px; width: 3px; height: auto; transform: translateX(-50%); }
+.pl__link.down i::after { right: auto; top: auto; bottom: -4px; left: -6px; border: 7.5px solid transparent; border-top: 11px solid var(--c); border-bottom: 0; }
+.pl__link.down span { top: 0; left: 0; transform: translateX(calc(50% + 24px)); }
+
+.capture .pl__card, .capture .pl__link { transition: none; }

@@ -1,0 +1,27 @@
+.pq__funnel { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 4px; }
+.pq__row { display: grid; grid-template-columns: 52px 430px 1fr 130px; align-items: center; gap: 16px; min-height: 0; flex: 1; border-bottom: 1px solid var(--line); }
+.pq__row:last-child { border-bottom: 0; }
+.pq__n { font-family: var(--f-mono); font-size: 22px; color: var(--dim); text-align: right; }
+.pq__t { display: flex; flex-direction: column; line-height: 1.12; }
+.pq__t b { font-size: 26px; font-weight: 600; color: var(--text); }
+.pq__t span { font-size: 21px; color: var(--text-2); }
+.pq__bar { position: relative; height: 100%; display: flex; align-items: center; gap: 12px; }
+.pq__bar i { display: block; height: 26px; border-radius: 4px; background: var(--red); min-width: 6px; box-shadow: 0 0 14px rgba(255,59,59,0.35); }
+.pq__bar em { font-style: normal; font-family: var(--f-mono); font-weight: 700; font-size: 24px; color: var(--red); white-space: nowrap; }
+.pq__left { font-family: var(--f-mono); font-size: 24px; color: var(--text); text-align: right; }
+.pq__row--end .pq__t b { color: var(--text-2); }
+.pq__row--final .pq__t b, .pq__row--final .pq__left { color: var(--green); font-weight: 700; }
+.pq__row--final .pq__left { font-size: 28px; }
+
+.pq__side { width: 620px; flex: none; display: flex; flex-direction: column; gap: 22px; }
+.pq__sidebox { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pq__sidebox > .panel { flex: 1; }
+.pq__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: space-between; height: 100%; }
+.pq__list li { display: flex; flex-direction: column; line-height: 1.12; }
+.pq__list b { font-size: 25px; font-weight: 600; color: var(--merc); }
+.pq__list span { font-size: 21px; color: var(--text-2); }
+.pq__honest { background: rgba(10,14,19,0.9); border: 1px solid rgba(255,184,28,0.4); border-radius: var(--radius); padding: 18px 26px; }
+.pq__honest-k { font-family: var(--f-mono); font-size: 16px; letter-spacing: 0.16em; color: var(--amber); }
+.pq__honest p { font-size: 24px; line-height: 1.25; margin: 8px 0 0; color: var(--text-2); }
+.pq__honest b { color: var(--text); font-family: var(--f-mono); font-size: 23px; }
+.pq__honest b.c-merc { color: var(--merc); }

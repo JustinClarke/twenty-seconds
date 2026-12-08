@@ -1,0 +1,11 @@
+lap,code,kind,label
+25,HAM,lead,HAM first at the line on lap 25 (VER stopped)
+25,VER,pit,VER stops (lap 25): MEDIUM -> HARD; HAM inherits the lead
+31,HAM,pit,HAM stops (lap 31): MEDIUM -> HARD; rejoins P2 behind VER
+32,VER,lead,VER back in front at the line on lap 32 (HAM in the pits)
+34,HAM,close,"HAM within 1 s of VER at the line (laps 34,35,37,38); never inside 1 s at lap 47 (1.023 s)"
+38,HAM,closest,Closest gap behind VER while on hards: 0.346 s at end of lap 38
+48,HAM,pit,HAM second stop (lap 48): HARD -> fresh MEDIUM; ~19 s behind VER on rejoin
+67,HAM,lead,HAM first at the line on lap 67 (on-track pass of VER during lap 67)
+67,VER,pit,VER stops (lap 67): HARD -> SOFT (fastest-lap attempt) after losing the lead
+69,VER,fastest,"Fastest lap of the race: VER 77.103 s (lap 69, SOFT)"

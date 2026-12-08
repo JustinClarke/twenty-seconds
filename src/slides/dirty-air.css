@@ -1,0 +1,4 @@
+.dirty-air__left { width: 800px; flex: none; display: flex; flex-direction: column; gap: 18px; }
+.dirty-air__tax { display: flex; gap: 22px; align-items: center; }
+.dirty-air__tax .kpi .v { font-size: 64px; }
+.dirty-air__tax p { margin: 0; font-size: 21px; line-height: 1.25; color: var(--text-2); }

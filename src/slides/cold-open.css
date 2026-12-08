@@ -1,0 +1,36 @@
+.cold { position: absolute; inset: 0; background: #000; color: var(--text); overflow: hidden; }
+.cold__dateline {
+  position: absolute; left: var(--pad-x); top: 118px; font-family: var(--f-mono); font-size: 25px;
+  letter-spacing: 0.2em; color: var(--text-2); white-space: nowrap;
+}
+.cold__dateline b { color: var(--merc); font-weight: 400; }
+.cold__caret { display: inline-block; width: 0.6em; height: 1.05em; background: var(--merc); margin-left: 6px; vertical-align: -0.18em; }
+.cold__caret.blink { animation: cold-blink 1s steps(1) infinite; }
+@keyframes cold-blink { 50% { opacity: 0; } }
+.cold__lines { position: absolute; left: var(--pad-x); top: 214px; width: 1240px; transition: opacity 0.9s var(--ease); }
+.cold__line {
+  font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 96px; line-height: 1.04;
+  letter-spacing: -0.005em; margin: 0 0 14px; white-space: nowrap;
+}
+.cold__line em { font-style: italic; color: var(--merc); }
+.cold__line .them { color: var(--rbr); }
+.cold__sub { font-family: var(--f-mono); font-size: 26px; letter-spacing: 0.04em; color: var(--text-2); margin: 10px 0 0; line-height: 1.5; }
+.cold__sub b { font-weight: 400; color: var(--merc); }
+.cold__sub i { font-style: normal; color: var(--rbr); }
+.cold__ask {
+  position: absolute; left: var(--pad-x); width: 1240px; top: 776px; font-size: 44px; line-height: 1.22; color: var(--text);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.cold__ask b { font-weight: 600; color: var(--amber); }
+.cold__tower { position: absolute; right: var(--pad-x); top: 150px; transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+.cold__tower-cap { font-family: var(--f-mono); font-size: 18px; letter-spacing: 0.18em; color: var(--dim); margin-bottom: 12px; display: flex; justify-content: space-between; }
+.cold__tower-cap b { color: var(--red); font-weight: 400; }
+.cold__dim { opacity: 0.045; }
+.cold__q {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none;
+  font-family: var(--f-display); font-weight: 800; font-style: italic; font-size: 262px; line-height: 0.95; letter-spacing: -0.01em;
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.cold__q span { color: var(--amber); }
+.cold__q small { display: block; font-family: var(--f-mono); font-style: normal; font-weight: 400; font-size: 24px; letter-spacing: 0.3em; color: var(--dim); margin-top: 34px; }
+.cold__off { opacity: 0; transform: translateY(18px); }

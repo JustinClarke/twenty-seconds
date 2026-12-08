@@ -1,0 +1,11 @@
+.rsf__chart { position: absolute; inset: 0; }
+.rsf__chart svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.rsf__hint { position: absolute; left: 0; right: 0; top: 56%; text-align: center; font-family: var(--f-mono); font-size: 22px; letter-spacing: 0.16em; color: var(--dim); pointer-events: none; transition: opacity 0.4s; }
+.rsf__side { width: 470px; flex: none; display: flex; flex-direction: column; gap: 22px; }
+.rsf__stat { display: flex; align-items: baseline; justify-content: space-between; font-family: var(--f-mono); }
+.rsf__stat .l { font-size: 16px; letter-spacing: 0.14em; color: var(--dim); text-transform: uppercase; line-height: 1.4; }
+.rsf__stat .v { font-size: 60px; font-weight: 700; line-height: 1; }
+.rsf__stat .v small { font-size: 24px; color: var(--text-2); font-weight: 400; margin-left: 4px; }
+.rsf__note { font-size: 24px; line-height: 1.3; color: var(--text); margin: 0; padding: 14px 20px; background: rgba(5,7,10,0.92); border: 1px solid rgba(255,184,28,0.4); border-left: 5px solid var(--amber); border-radius: 10px; transition: opacity .6s; }
+.rsf__note b { color: var(--amber); font-weight: 600; }
+.rsf__pop { transition: opacity 0.5s var(--ease); }

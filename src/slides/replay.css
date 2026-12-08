@@ -1,0 +1,71 @@
+.replay { position: absolute; inset: 0; }
+.replay__kicker { position: absolute; left: 84px; top: 40px; right: 84px; z-index: 3; }
+.replay__map { position: absolute; left: 70px; top: 96px; height: 800px; }
+.replay__map svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.replay__map .track-glow { filter: drop-shadow(0 0 18px rgba(0,210,190,0.22)); }
+.replay__right { position: absolute; left: 930px; top: 96px; width: 906px; height: 800px; display: flex; flex-direction: column; gap: 22px; }
+.replay__head { display: flex; align-items: flex-end; gap: 44px; height: 118px; }
+.replay__lap { font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 118px; line-height: 0.82; }
+.replay__lap small { font-size: 0.34em; color: var(--dim); margin-left: 6px; letter-spacing: 0.02em; }
+.replay__clock { font-family: var(--f-mono); font-size: 30px; line-height: 1.1; color: var(--text); }
+.replay__clock span { display: block; font-size: 14px; letter-spacing: 0.16em; color: var(--dim); margin-bottom: 4px; }
+.replay__state { margin-left: auto; font-family: var(--f-mono); font-size: 16px; letter-spacing: 0.14em; padding: 7px 14px; border-radius: 5px; border: 1px solid var(--line-2); color: var(--dim); white-space: nowrap; }
+.replay__state.live { color: var(--green); border-color: rgba(34,214,107,0.55); }
+.replay__state.live i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--green); margin-right: 9px; animation: replay-blink 1s ease-in-out infinite; }
+.capture .replay__state.live i { animation: none; }
+@keyframes replay-blink { 50% { opacity: 0.25; } }
+.replay__row { display: flex; gap: 22px; align-items: stretch; }
+.replay__tower { position: relative; flex: none; }
+.replay__flash { position: absolute; inset: -3px; border-radius: 12px; border: 3px solid var(--merc); pointer-events: none; animation: replay-flash 1.6s ease-out forwards; }
+@keyframes replay-flash { 0% { opacity: 1; box-shadow: 0 0 40px var(--merc), inset 0 0 40px rgba(0,210,190,0.35); } 100% { opacity: 0; box-shadow: 0 0 0 transparent; } }
+.replay__gapcard { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 18px 24px; background: linear-gradient(180deg, rgba(6,8,11,0.96), rgba(3,4,6,0.97)); border: 1px solid #1c252f; border-radius: 10px; }
+.replay__gapcard .v { font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 92px; line-height: 0.9; }
+.replay__gapcard .v small { font-size: 0.42em; color: var(--text-2); margin-left: 6px; }
+.replay__gapcard .l { font-family: var(--f-mono); font-size: 14px; letter-spacing: 0.14em; color: var(--dim); text-transform: uppercase; }
+.replay__gapcard .rate { font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 54px; line-height: 1; }
+.replay__gapcard .rate small { font-size: 0.5em; color: var(--text-2); }
+.replay__chart { flex: 1; min-height: 0; }
+.replay__banner { position: absolute; z-index: 4; pointer-events: none; transform-origin: 0 100%; }
+.replay__box { background: var(--amber); color: #120c00; padding: 8px 22px 10px; transform: skewX(-12deg); box-shadow: 0 0 40px rgba(255,184,28,0.55); animation: replay-pulse 0.7s ease-in-out infinite alternate; }
+.replay__box b { display: block; font-family: var(--f-display); font-style: italic; font-size: 56px; line-height: 1; transform: skewX(12deg); white-space: nowrap; }
+.replay__box span { display: block; font-family: var(--f-mono); font-weight: 700; font-size: 17px; letter-spacing: 0.1em; transform: skewX(12deg); white-space: nowrap; }
+.capture .replay__box { animation: none; }
+.replay__box.ver { background: var(--rbr); color: #fff; box-shadow: 0 0 40px rgba(58,91,255,0.6); }
+@keyframes replay-pulse { from { filter: brightness(1); } to { filter: brightness(1.25); } }
+.replay__box span em { font-style: normal; font-variant-numeric: tabular-nums; }
+.replay__decide { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 5; text-align: center; pointer-events: none; animation: replay-in 0.35s ease-out; }
+.replay__decide .q { font-family: var(--f-mono); font-weight: 700; font-size: 20px; letter-spacing: 0.22em; color: var(--amber); margin-bottom: 18px; text-shadow: 0 2px 8px #000; }
+.replay__decide .opts { display: flex; align-items: center; gap: 22px; }
+.replay__decide .opt { width: 330px; padding: 18px 22px 20px; background: rgba(6,9,12,0.92); border: 2px solid rgba(255,255,255,0.18); transform: skewX(-8deg); text-align: left; }
+.replay__decide .opt > * { transform: skewX(8deg); }
+.replay__decide .opt b { display: block; font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 50px; line-height: 1; margin-bottom: 10px; white-space: nowrap; }
+.replay__decide .opt span { display: block; font-size: 19px; line-height: 1.35; color: var(--text-2); }
+.replay__decide .opt.box { border-color: var(--amber); box-shadow: 0 0 40px rgba(255,184,28,0.35); }
+.replay__decide .opt.box b { color: var(--amber); }
+.replay__decide .opt.stay b { color: var(--text); }
+.replay__decide .or { font-family: var(--f-mono); font-size: 18px; color: var(--faint); letter-spacing: 0.15em; }
+.replay__decide .key { margin-top: 20px; font-family: var(--f-mono); font-size: 17px; letter-spacing: 0.18em; color: var(--text-2); text-transform: uppercase; animation: replay-pulse 0.9s ease-in-out infinite alternate; }
+.capture .replay__decide, .capture .replay__decide .key { animation: none; }
+@keyframes replay-in { from { opacity: 0; transform: translate(-50%, -46%); } to { opacity: 1; transform: translate(-50%, -50%); } }
+.replay__stem { position: absolute; width: 3px; background: var(--amber); }
+.replay__lead { position: absolute; left: 61%; top: 40%; transform: translate(-50%, -50%) skewX(-8deg); text-align: center; z-index: 4; pointer-events: none; }
+.replay__lead i { display: block; font-family: var(--f-display); font-weight: 700; font-size: 120px; line-height: 0.9; color: #fff; text-shadow: 0 4px 0 rgba(0,0,0,0.6); }
+.replay__lead b { display: block; font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 62px; line-height: 0.95; color: var(--merc); text-shadow: 0 0 40px rgba(0,210,190,0.55), 0 4px 0 rgba(0,0,0,0.6); white-space: nowrap; }
+.replay__lead span { display: block; font-family: var(--f-mono); font-size: 20px; letter-spacing: 0.16em; color: var(--text-2); margin-top: 10px; text-shadow: 0 2px 8px #000; }
+.replay__flag { position: absolute; left: 61%; top: 40%; transform: translate(-50%, -50%); z-index: 4; text-align: center; pointer-events: none; }
+.replay__flag .chk { width: 380px; height: 76px; margin: 0 auto 18px; border: 3px solid #fff; background: conic-gradient(#fff 25%, #000 0 50%, #fff 0 75%, #000 0) 0 0 / 38px 38px; box-shadow: 0 0 40px rgba(255,255,255,0.25); transform: skewX(-10deg); }
+.replay__flag b { display: block; font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 66px; line-height: 0.95; color: #fff; text-shadow: 0 4px 0 rgba(0,0,0,0.7); white-space: nowrap; transform: skewX(-8deg); }
+.replay__flag b em { color: var(--merc); }
+.replay__flag span { display: block; font-family: var(--f-mono); font-size: 20px; letter-spacing: 0.14em; color: var(--text-2); margin-top: 12px; text-shadow: 0 2px 8px #000; white-space: nowrap; }
+.replay__radio { position: absolute; left: 84px; right: 84px; top: 902px; }
+.replay__radio .radio { margin: 0; }
+.replay__src { position: absolute; left: 84px; top: 996px; }
+.replay__src .src { margin: 0; }
+
+/* replay speed toggle, beside the state chip */
+.replay__speed { margin-left: auto; margin-right: 12px; font-family: var(--f-mono); font-size: 16px; letter-spacing: 0.1em; padding: 7px 14px; border-radius: 5px; border: 1px solid var(--line-2); background: transparent; color: var(--text); cursor: pointer; white-space: nowrap; }
+.replay__speed span { color: var(--dim); margin-right: 10px; letter-spacing: 0.14em; }
+.replay__speed:hover { border-color: var(--merc); }
+.replay__speed + .replay__state { margin-left: 0; }
+.capture .replay__speed { display: none; }
+.capture .replay__speed + .replay__state { margin-left: auto; }

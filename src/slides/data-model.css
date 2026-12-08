@@ -1,0 +1,22 @@
+.dm { height: 100%; display: flex; flex-direction: column; gap: 6px; }
+.dm__svg { flex: 1; min-height: 0; overflow: visible; }
+.dm__svg text { font-family: var(--f-mono); }
+.dm__box rect { fill: rgba(10,14,19,0.95); stroke: #8ea0b2; stroke-width: 2; }
+.dm__box--main rect { stroke: var(--merc); stroke-width: 4; fill: rgba(0,210,190,0.1); filter: drop-shadow(0 0 14px rgba(0,210,190,0.35)); }
+.dm__box--fact rect { stroke: #e8eef4; }
+.dm__box--dim rect { stroke: #8ea0b2; }
+.dm__box--side rect { stroke: #5c6a78; stroke-dasharray: 8 6; }
+.dm__name { font-size: 24px; font-weight: 700; fill: var(--text); }
+.dm__box--main .dm__name { fill: var(--merc); }
+.dm__rows { font-size: 22px; fill: var(--text); }
+.dm__sub { font-size: 19px; fill: var(--dim); }
+.dm__rel line { stroke: #8ea0b2; stroke-width: 2.5; }
+.dm__rel rect { fill: #0b1016; stroke: #3a4756; }
+.dm__rel text { font-size: 19px; fill: var(--text-2); }
+.dm__rel .dm__card { font-size: 26px; font-weight: 700; fill: var(--text); }
+.dm__same { stroke: #5c6a78; stroke-width: 2.5; stroke-dasharray: 3 7; }
+.dm__cap { font-size: 18px; fill: var(--dim); }
+.dm__chip { font-size: 19px; fill: var(--text-2); }
+.dm__note { font-size: 23px; line-height: 1.25; color: var(--text-2); border-top: 1px solid var(--line); padding-top: 10px; }
+.dm__note b { color: var(--text); font-weight: 600; }
+.dm__rel .dm__cardbg { fill: #0b1016; stroke: none; }

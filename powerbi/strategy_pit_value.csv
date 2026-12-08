@@ -1,0 +1,7 @@
+code,stint,compoundName,cliffOnsetLapInStint,stintLengthLaps,optimalPitLapInStint,optimalPitLap,actualPitLap,endLap,overrunLaps,opportunityCostS,confidence,undercutThreatLap,pitLaneLossS,pitLossSource,pitLossImputed,horizonSource,horizonLaps,optimalPitLapRaceInStint,optimalPitLapRace,opportunityCostRaceS,verdict
+HAM,1,MEDIUM,,29,16,18,31.0,31,13.0,5.717,0.75,2.0,22.036,empirical,False,two_stint,44,23,25,1.249,overran
+HAM,2,HARD,,15,36,71,48.0,49,-21.0,15.413,0.972,33.0,22.036,empirical,False,two_stint,36,36,71,15.413,early
+HAM,3,MEDIUM,,21,21,71,,70,,0.0,0.0,50.0,22.036,empirical,False,race_remainder,21,21,71,0.0,
+VER,1,MEDIUM,,23,22,24,25.0,25,1.0,0.022,0.825,,22.036,empirical,False,two_stint,63,23,25,0.0,optimal
+VER,2,HARD,,40,42,71,67.0,67,-2.0,13.453,0.976,27.0,22.036,empirical,False,two_stint,42,42,71,13.453,early
+VER,3,SOFT,,2,2,71,,70,,0.0,0.0,69.0,22.036,empirical,False,race_remainder,2,2,71,0.0,

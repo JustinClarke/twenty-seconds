@@ -1,0 +1,18 @@
+.ml__record { display: flex; flex-direction: column; gap: 18px; font-family: var(--f-mono); }
+.ml__rowh { display: flex; justify-content: space-between; align-items: center; font-size: 22px; letter-spacing: 0.06em; color: var(--text); }
+.ml__stamp { font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: 44px; color: var(--red); border: 4px solid var(--red); border-radius: 8px; padding: 0 16px; transform: rotate(-6deg); letter-spacing: 0.04em; box-shadow: 0 0 24px rgba(255,70,85,0.3); }
+.ml__record dl { display: grid; grid-template-columns: 1fr auto; gap: 12px 20px; margin: 4px 0 0; font-size: 22px; }
+.ml__record dt { color: var(--dim); text-transform: uppercase; letter-spacing: 0.1em; font-size: 17px; align-self: center; }
+.ml__record dd { margin: 0; text-align: right; font-size: 30px; font-weight: 700; }
+.ml__out { margin-top: 6px; padding-top: 16px; border-top: 1px dashed rgba(181,92,255,0.4); font-size: 24px; font-family: var(--f-body); }
+.ml__ver { font-family: var(--f-body); font-size: 19px; color: var(--text-2); }
+.ml__cols { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto; gap: 22px; min-width: 0; }
+.ml__col { border-radius: var(--radius); padding: 22px 26px; background: rgba(10,10,18,0.88); }
+.ml__col.model { border: 1px solid rgba(181,92,255,0.45); }
+.ml__col.race { border: 1px solid rgba(0,210,190,0.45); }
+.ml__col ul { margin: 14px 0 0; padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 16px; font-size: 23px; line-height: 1.32; color: var(--text-2); }
+.ml__col li b { color: var(--text); }
+.ml__next { grid-column: 1 / -1; border-radius: var(--radius); padding: 18px 24px; background: rgba(10,10,18,0.88); border: 1px solid var(--line-2); }
+.ml__chips { display: flex; gap: 14px; margin-top: 12px; flex-wrap: wrap; }
+.ml__chips span { font-size: 21px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(181,92,255,0.45); background: rgba(181,92,255,0.08); }
+.ml__chips b { color: var(--purple); font-family: var(--f-mono); margin-right: 6px; }

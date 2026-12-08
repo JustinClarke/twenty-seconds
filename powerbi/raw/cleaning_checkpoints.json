@@ -1,0 +1,230 @@
+{
+  "generated": "2026-12-05",
+  "source": "FastF1 bronze laps, season=2018-2025 race sessions (off-the-pace data/bronze). 2026 excluded (holdout).",
+  "source_rows": 188482,
+  "steps": [
+    {
+      "n": 1,
+      "name": "Load raw CSV",
+      "rows_after": 188482,
+      "detail": "Imported 188,482 race laps (2018-2025, 36 distinct race slugs, 172 races)."
+    },
+    {
+      "n": 2,
+      "name": "Durations to seconds",
+      "rows_after": 188482,
+      "detail": "Divided LapTime, PitInTime, PitOutTime and the three sector times by 1,000,000,000 (nanoseconds to seconds); 753 LapTime values are null."
+    },
+    {
+      "n": 3,
+      "name": "Fix data types",
+      "rows_after": 188482,
+      "detail": "LapNumber, Stint, TyreLife and Position changed from decimal (e.g. 47.0) to whole numbers; nulls kept (Stint 646, TyreLife 1,361)."
+    },
+    {
+      "n": 4,
+      "name": "Fix HAM Hungary 2019 lap-49 label",
+      "rows_after": 188482,
+      "detail": "Hamilton's out-lap (lap 49) was labelled HARD/age 18/stint 2; set to MEDIUM, stint 3, and tyre life restarted so laps 49-70 read 1-22 (22 rows touched; 1 compound change)."
+    },
+    {
+      "n": 5,
+      "name": "Derive stint lap",
+      "rows_after": 188482,
+      "detail": "Added StintLap = LapNumber minus the first lap of that driver's stint, plus 1 (1 = out-lap). Rows unchanged."
+    },
+    {
+      "n": 6,
+      "name": "Drop laps with no LapTime",
+      "rows_after": 187729,
+      "detail": "Removed 753 laps where LapTime is null (timing missing)."
+    },
+    {
+      "n": 7,
+      "name": "Drop deleted laps",
+      "rows_after": 186031,
+      "detail": "Removed 1,698 laps deleted by race control (track limits, mostly) that still had a time."
+    },
+    {
+      "n": 8,
+      "name": "Drop in-laps and out-laps",
+      "rows_after": 174645,
+      "detail": "Removed 11,386 laps with a PitInTime or PitOutTime (pit-lane time distorts pace)."
+    },
+    {
+      "n": 9,
+      "name": "Drop SC / VSC / red-flag laps",
+      "rows_after": 163858,
+      "detail": "Removed 10,787 laps whose TrackStatus contains 4 (safety car), 5 (red flag), 6 (VSC deployed) or 7 (VSC ending). Yellow (2) and 1 (clear) stay."
+    },
+    {
+      "n": 10,
+      "name": "Drop the opening lap",
+      "rows_after": 161483,
+      "detail": "Removed 2,375 lap-1 rows (standing start, grid congestion)."
+    },
+    {
+      "n": 11,
+      "name": "Drop unknown compound, group 2018 soft names",
+      "rows_after": 160742,
+      "detail": "Removed 741 laps with a null/UNKNOWN/TEST_UNKNOWN compound; added CompoundClean, mapping HYPERSOFT/ULTRASOFT/SUPERSOFT to SOFT (9,351 laps, all 2018)."
+    },
+    {
+      "n": 12,
+      "name": "107% rule",
+      "rows_after": 157818,
+      "detail": "Removed 2,924 laps slower than 107% of that race's median (median of the 160,742 remaining laps, per race)."
+    },
+    {
+      "n": 13,
+      "name": "Merge race and driver tables",
+      "rows_after": 157818,
+      "detail": "Left-joined races (round, event, country, circuit) and results (full name, grid, finish) onto each lap. Rows unchanged; 0 laps found no results row."
+    },
+    {
+      "n": 14,
+      "name": "Unpivot sector times (laps_sectors table)",
+      "rows_after": 157818,
+      "detail": "Separate table: Sector1-3 seconds unpivoted into long form, 473,302 rows (152 null sector times dropped). laps_clean itself stays at 157,818 rows."
+    }
+  ],
+  "final_rows": 157818,
+  "sectors_long_rows": 473302,
+  "laps_staged_rows": 188482,
+  "check_values": {
+    "pit_stops_rows": 5941,
+    "pit_stops_null_duration": 391,
+    "pit_stops_median_duration_s": 23.564,
+    "pit_stops_races_covered": 172,
+    "hungaroring_races_in_data": 8,
+    "hungaroring_races_with_neutralised_lap": 3,
+    "hungaroring_races_with_neutralised_lap_in_laps_48_70": 2,
+    "max_lap_number_raw": 87,
+    "hungary2019_tyre_slope_by_stint": {
+      "HAM_stint2_HARD": {
+        "laps": 15,
+        "slope_raw_s_per_lap": -0.0104,
+        "slope_fuel_corrected_s_per_lap": 0.0286
+      },
+      "VER_stint2_HARD": {
+        "laps": 40,
+        "slope_raw_s_per_lap": -0.0351,
+        "slope_fuel_corrected_s_per_lap": 0.0039
+      },
+      "HAM_stint3_MEDIUM": {
+        "laps": 21,
+        "slope_raw_s_per_lap": 0.0649,
+        "slope_fuel_corrected_s_per_lap": 0.1039
+      }
+    },
+    "races_in_laps_staged": 172,
+    "races_with_neutralised_lap": 127,
+    "share_races_with_neutralised_lap": 0.7384,
+    "share_races_with_neutralised_lap_in_laps_48_70": 0.2454,
+    "laps_staged_rows": 188482,
+    "distinct_drivers_clean": 43,
+    "distinct_races_clean": 171,
+    "distinct_circuits_clean": 32,
+    "hungary2019_laps_50_66_both_cars_clean": 17,
+    "hungary2019_mean_lap_s_HAM_50_66": 79.214,
+    "hungary2019_mean_lap_s_VER_50_66": 80.323,
+    "hungary2019_VER_minus_HAM_s_per_lap_50_66": 1.109,
+    "pooled_slope_PaceVsMedian_s_per_lap_of_tyre_age": {
+      "SOFT": -0.0157,
+      "MEDIUM": -0.021,
+      "HARD": -0.0104
+    },
+    "max_lap_number_clean": 87,
+    "median_LapTime_s_clean": 86.606
+  },
+  "compound_share": [
+    {
+      "compound": "SOFT",
+      "laps": 36666,
+      "share": 0.2323
+    },
+    {
+      "compound": "MEDIUM",
+      "laps": 54986,
+      "share": 0.3484
+    },
+    {
+      "compound": "HARD",
+      "laps": 60762,
+      "share": 0.385
+    },
+    {
+      "compound": "INTERMEDIATE",
+      "laps": 5383,
+      "share": 0.0341
+    },
+    {
+      "compound": "WET",
+      "laps": 21,
+      "share": 0.0001
+    }
+  ],
+  "by_season": [
+    {
+      "season": 2018,
+      "raw": 21410,
+      "clean": 18444
+    },
+    {
+      "season": 2019,
+      "raw": 23676,
+      "clean": 20661
+    },
+    {
+      "season": 2020,
+      "raw": 18350,
+      "clean": 14888
+    },
+    {
+      "season": 2021,
+      "raw": 23756,
+      "clean": 20103
+    },
+    {
+      "season": 2022,
+      "raw": 23577,
+      "clean": 18457
+    },
+    {
+      "season": 2023,
+      "raw": 24420,
+      "clean": 20167
+    },
+    {
+      "season": 2024,
+      "raw": 26604,
+      "clean": 22859
+    },
+    {
+      "season": 2025,
+      "raw": 26689,
+      "clean": 22239
+    }
+  ],
+  "notes": [
+    "Durations are int64 nanoseconds in the source: 187,729 LapTime values; divide by 1e9 for seconds.",
+    "LapTime is null on 753 laps (0.40%).",
+    "LapNumber, Stint, TyreLife and Position are floats in the source (e.g. 47.0); 646 Stint and 1,361 TyreLife values are null.",
+    "1,698 laps are flagged Deleted (lap time kept but cancelled by race control).",
+    "TrackStatus is a string of digit codes: 14,912 laps have 2+ digits (e.g. '124'), 1,340 are an empty string. Only the codes 4/5/6/7 mark SC/red/VSC.",
+    "Compound labels: 60 UNKNOWN, 459 the text 'None' and 646 the text 'nan' (no tyre data); 2018 uses HYPERSOFT/ULTRASOFT/SUPERSOFT (10,759 laps); INTERMEDIATE 9,365 and WET 733 laps in the raw table.",
+    "Source has no TEST_UNKNOWN label in 2018-2025; the Power Query step still treats it as unknown for safety.",
+    "6,155 in-laps and 6,069 out-laps carry pit timestamps.",
+    "998 laps have no LapStartDate; 26,667 laps are IsAccurate = False (not used as a filter).",
+    "281 laps are FastF1Generated (interpolated by FastF1).",
+    "Race coverage: 172 races in 2018-2025 (the 2018 Italian GP is missing from the source).",
+    "Known label error fixed in step 4: HAM, 2019 Hungarian GP, lap 49 labelled HARD with tyre life 18 although he had just fitted new MEDIUMs.",
+    "After the fix HAM 2019 Hungary laps 50-70 have TyreLife = LapNumber - 48: True.",
+    "2021 Belgian GP (rain, 60 laps in the source) has no clean lap left, so laps_clean covers 171 of the 172 races.",
+    "A pooled tyre-age slope over all races is negative (fuel burn-off and mixed stints outweigh wear); use the slope per race/driver/stint, with fuel correction.",
+    "0 duplicate (season, race, driver) rows in results (kept first).",
+    "Merged laps: 0 laps with no matching result row.",
+    "pit_stops_raw: 5,941 stops; 21 stops do not match a driver_id in results_raw (join on season + round + driver_id). duration_s is stored as a decimal number, with 0 stops above 60 s.",
+    "Warehouse comparison: laps_clean has 157,818 rows vs the warehouse's 161,040 decomposed laps (-3,222, -2.00%). Rules were not tuned. The warehouse's own valid-lap rule (timed, not in/out, not deleted, no 4/5/6/7 in TrackStatus, lap > 1) gives 161,483 here, within 0.28% of 161,040 (the warehouse also requires IsAccurate from 2019 and drops a few hand-listed laps). The two extra Power BI rules (unknown compound, 107%) then remove 3,665 more laps, which is why the final count is lower."
+  ]
+}

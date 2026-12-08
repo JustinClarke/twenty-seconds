@@ -1,0 +1,193 @@
+scenario,scenario_name,variant,lap,gap_ham_behind_ver_s,pit_loss_s,pass_lap
+A,"Plan A: stay out, attack on hards",modelLoss,47,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,48,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,49,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,50,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,51,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,52,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,53,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,54,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,55,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,56,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,57,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,58,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,59,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,60,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,61,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,62,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,63,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,64,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,65,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,66,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,67,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,68,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,69,1.023,0.0,
+A,"Plan A: stay out, attack on hards",modelLoss,70,1.023,0.0,
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,47,1.023,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,48,3.557,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,49,21.637,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,50,20.322,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,51,19.116,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,52,18.018,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,53,17.027,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,54,16.145,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,55,15.37,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,56,14.703,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,57,14.145,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,58,13.694,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,59,13.351,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,60,13.116,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,61,12.646,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,62,11.942,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,63,11.003,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,64,9.829,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,65,8.421,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,66,6.777,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,67,4.9,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,68,2.787,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,69,0.44,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,modelLoss,70,-2.142,22.036,70.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,47,1.023,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,48,3.185,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,49,18.4,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,50,17.086,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,51,15.879,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,52,14.781,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,53,13.791,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,54,12.908,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,55,12.133,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,56,11.467,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,57,10.908,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,58,10.457,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,59,10.114,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,60,9.879,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,61,9.409,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,62,8.705,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,63,7.766,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,64,6.592,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,65,5.184,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,66,3.541,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,67,1.663,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,68,-0.45,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,69,-2.797,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,measuredLoss,70,-5.379,18.799,68.0
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,47,1.023,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,48,3.557,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,49,22.693,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,50,22.327,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,51,21.961,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,52,21.595,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,53,21.229,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,54,20.863,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,55,20.497,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,56,20.131,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,57,19.765,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,58,19.399,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,59,19.033,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,60,18.667,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,61,18.301,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,62,17.935,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,63,17.569,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,64,17.203,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,65,16.837,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,66,16.471,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,67,16.105,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,68,15.739,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,69,15.373,22.036,
+B,Plan B: pit lap 48 for MEDIUM,modelLossModelTyre,70,15.007,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,47,1.023,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,48,1.023,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,49,1.023,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,50,1.023,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,51,3.557,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,52,21.648,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,53,20.345,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,54,19.15,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,55,18.062,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,56,17.083,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,57,16.212,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,58,15.448,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,59,14.793,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,60,14.245,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,61,13.463,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,62,12.446,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,63,11.194,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,64,9.708,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,65,7.987,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,66,6.031,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,67,3.841,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,68,1.415,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,69,-1.244,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,modelLoss,70,-4.139,22.036,69.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,47,1.023,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,48,1.023,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,49,1.023,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,50,1.023,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,51,3.185,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,52,18.411,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,53,17.108,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,54,15.913,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,55,14.826,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,56,13.846,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,57,12.975,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,58,12.212,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,59,11.556,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,60,11.008,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,61,10.226,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,62,9.209,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,63,7.957,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,64,6.471,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,65,4.75,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,66,2.794,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,67,0.604,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,68,-1.821,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,69,-4.481,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,measuredLoss,70,-7.376,18.799,68.0
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,47,1.023,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,48,1.023,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,49,1.023,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,50,1.023,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,51,3.557,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,52,22.693,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,53,22.327,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,54,21.961,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,55,21.595,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,56,21.229,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,57,20.863,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,58,20.497,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,59,20.131,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,60,19.765,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,61,19.399,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,62,19.033,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,63,18.667,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,64,18.301,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,65,17.935,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,66,17.569,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,67,17.203,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,68,16.837,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,69,16.471,22.036,
+C,Plan C: pit lap 51 for MEDIUM,modelLossModelTyre,70,16.105,22.036,
+ACTUAL,Actual race,actual,47,1.023,,67.0
+ACTUAL,Actual race,actual,48,3.138,,67.0
+ACTUAL,Actual race,actual,49,19.231,,67.0
+ACTUAL,Actual race,actual,50,18.174,,67.0
+ACTUAL,Actual race,actual,51,17.566,,67.0
+ACTUAL,Actual race,actual,52,16.023,,67.0
+ACTUAL,Actual race,actual,53,16.048,,67.0
+ACTUAL,Actual race,actual,54,15.87,,67.0
+ACTUAL,Actual race,actual,55,15.684,,67.0
+ACTUAL,Actual race,actual,56,15.473,,67.0
+ACTUAL,Actual race,actual,57,14.707,,67.0
+ACTUAL,Actual race,actual,58,13.462,,67.0
+ACTUAL,Actual race,actual,59,12.22,,67.0
+ACTUAL,Actual race,actual,60,10.954,,67.0
+ACTUAL,Actual race,actual,61,9.392,,67.0
+ACTUAL,Actual race,actual,62,7.865,,67.0
+ACTUAL,Actual race,actual,63,5.583,,67.0
+ACTUAL,Actual race,actual,64,3.2,,67.0
+ACTUAL,Actual race,actual,65,1.024,,67.0
+ACTUAL,Actual race,actual,66,0.382,,67.0
+ACTUAL,Actual race,actual,67,-5.34,,67.0
+ACTUAL,Actual race,actual,68,-24.413,,67.0
+ACTUAL,Actual race,actual,69,-20.041,,67.0
+ACTUAL,Actual race,actual,70,-17.796,,67.0

@@ -1,0 +1,10 @@
+.the-call__brief { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 34px; padding: 0 12px; transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+.the-call__brief.off { opacity: 0; transform: translateY(-14px); pointer-events: none; }
+.the-call__q { font-family: var(--f-display); font-weight: 700; font-style: italic; font-size: 62px; line-height: 1.05; }
+.the-call__q b { color: var(--amber); font-weight: 700; }
+.the-call__gloss { display: flex; flex-direction: column; gap: 12px; max-width: 980px; border-left: 3px solid var(--line-2); padding-left: 24px; }
+.the-call__gloss p { margin: 0; font-size: 24px; line-height: 1.3; color: var(--text-2); }
+.the-call__gloss b { color: var(--text); font-weight: 600; }
+
+.the-call__frame { max-width: 1000px; font-size: 28px; line-height: 1.3; color: var(--text); background: rgba(255,184,28,0.08); border: 1px solid rgba(255,184,28,0.4); border-left: 5px solid var(--amber); border-radius: 10px; padding: 14px 22px; }
+.the-call__frame b { color: var(--amber); font-weight: 600; }

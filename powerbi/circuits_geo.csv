@@ -1,0 +1,33 @@
+circuit_key,circuit_name,jolpica_id,locality,country,lat,lon,swapsPer100Laps,overtakeRank,isHungaroring
+circuit_de_monaco,Circuit de Monaco,monaco,Monte Carlo,Monaco,43.7347,7.42056,8.704,1,False
+autodromo_internazionale_del_mugello,Autodromo Internazionale del Mugello,mugello,Mugello,Italy,43.9975,11.3719,36.364,2,False
+hungaroring,Hungaroring,hungaroring,Budapest,Hungary,47.5789,19.2486,38.403,3,True
+albert_park_circuit,Albert Park Circuit,albert_park,Melbourne,Australia,-37.8497,144.968,40.149,4,False
+marina_bay_street_circuit,Marina Bay Street Circuit,marina_bay,Marina Bay,Singapore,1.2914,103.864,44.118,5,False
+circuit_gilles_villeneuve,Circuit Gilles Villeneuve,villeneuve,Montreal,Canada,45.5,-73.5228,45.833,6,False
+istanbul_park,Istanbul Park,istanbul,Istanbul,Turkey,40.9517,29.405,46.729,7,False
+autodromo_enzo_e_dino_ferrari,Autodromo Enzo e Dino Ferrari,imola,Imola,Italy,44.3439,11.7167,47.893,8,False
+autodromo_hermanos_rodriguez,Autodromo Hermanos Rodriguez,rodriguez,Mexico City,Mexico,19.4042,-99.0907,49.66,9,False
+lusail_international_circuit,Lusail International Circuit,losail,Lusail,Qatar,25.49,51.4542,51.546,10,False
+bahrain_international_circuit_outer,Bahrain International Circuit (outer),bahrain,Sakhir,Bahrain,26.0325,50.5106,51.562,11,False
+circuit_de_barcelona_catalunya,Circuit de Barcelona-Catalunya,catalunya,Barcelona,Spain,41.57,2.26111,52.092,12,False
+n_rburgring,Nürburgring,nurburgring,Nürburg,Germany,50.3356,6.9475,52.174,13,False
+circuit_zandvoort,Circuit Zandvoort,zandvoort,Zandvoort,Netherlands,52.3888,4.54092,53.333,14,False
+silverstone_circuit,Silverstone Circuit,silverstone,Silverstone,UK,52.0786,-1.01694,53.886,15,False
+red_bull_ring,Red Bull Ring,red_bull_ring,Spielberg,Austria,47.2197,14.7647,58.029,16,False
+autodromo_nazionale_monza,Autodromo Nazionale Monza,monza,Monza,Italy,45.6156,9.28111,59.236,17,False
+sochi_autodrom,Sochi Autodrom,sochi,Sochi,Russia,43.4057,39.9578,59.574,18,False
+autodromo_internacional_do_algarve,Autodromo Internacional do Algarve,portimao,Portimão,Portugal,37.227,-8.6267,60.163,19,False
+miami_international_autodrome,Miami International Autodrome,miami,Miami,USA,25.9581,-80.2389,62.5,20,False
+shanghai_international_circuit,Shanghai International Circuit,shanghai,Shanghai,China,31.3389,121.22,63.776,21,False
+suzuka_circuit,Suzuka Circuit,suzuka,Suzuka,Japan,34.8431,136.541,64.751,22,False
+baku_city_circuit,Baku City Circuit,baku,Baku,Azerbaijan,40.3725,49.8533,65.411,23,False
+jeddah_corniche_circuit,Jeddah Corniche Circuit,jeddah,Jeddah,Saudi Arabia,21.6319,39.1044,66.316,24,False
+yas_marina_circuit,Yas Marina Circuit,yas_marina,Abu Dhabi,UAE,24.4672,54.6031,66.667,25,False
+autodromo_jose_carlos_pace,Autodromo Jose Carlos Pace,interlagos,São Paulo,Brazil,-23.7036,-46.6997,67.554,26,False
+circuit_of_the_americas,Circuit of the Americas,americas,Austin,USA,30.1328,-97.6411,67.806,27,False
+bahrain_international_circuit,Bahrain International Circuit,bahrain,Sakhir,Bahrain,26.0325,50.5106,68.593,28,False
+circuit_paul_ricard,Circuit Paul Ricard,ricard,Le Castellet,France,43.2506,5.79167,72.678,29,False
+circuit_de_spa_francorchamps,Circuit de Spa-Francorchamps,spa,Spa,Belgium,50.4372,5.97139,79.273,30,False
+hockenheimring,Hockenheimring,hockenheimring,Hockenheim,Germany,49.3278,8.56583,96.629,31,False
+las_vegas_street_circuit,Las Vegas Street Circuit,las_vegas,Nevada,USA,36.1162,-115.174,112.403,32,False

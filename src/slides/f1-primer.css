@@ -1,0 +1,25 @@
+.f1p__big { font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 60px; line-height: 1.05; color: var(--text-2); }
+.f1p__big b { font-size: 92px; font-weight: 800; color: var(--text); margin-right: 10px; }
+.f1p__big.amber b { color: var(--amber); }
+.f1p__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin: 30px 12px 0; }
+.f1p__grid i { aspect-ratio: 1; border-radius: 50%; background: var(--field); opacity: 0.8; max-width: 40px; }
+.f1p__cmp { display: flex; flex-direction: column; gap: 22px; margin: 30px 0 0; }
+.f1p__cmp .l { font-family: var(--f-mono); font-size: 18px; color: var(--dim); display: block; margin-bottom: 6px; }
+.f1p__b { height: 54px; border-radius: 8px; background: rgba(255,255,255,0.14); font-family: var(--f-mono); font-size: 24px; display: flex; align-items: center; padding: 0 14px; white-space: nowrap; }
+.f1p__b.amber { background: rgba(255,184,28,0.35); border: 1px solid var(--amber); color: var(--amber); }
+.f1p__p { margin: auto 0 0; font-size: 26px; line-height: 1.3; color: var(--text-2); }
+.f1p__p b { color: var(--text); font-weight: 600; }
+.f1p__tyres { display: flex; flex-direction: column; gap: 14px; margin: 18px 0 14px; }
+.f1p__tyre { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 12px 14px; }
+.f1p__tn { display: flex; flex-direction: column; font-size: 24px; line-height: 1.1; }
+.f1p__tn b { font-weight: 600; }
+.f1p__tn span { font-size: 20px; color: var(--dim); }
+.f1p__life { grid-column: 2; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.08); margin-top: -6px; }
+.f1p__life i { display: block; height: 100%; border-radius: 5px; }
+.f1p__cap { font-family: var(--f-mono); font-size: 18px; color: var(--dim); }
+.f1p__bar { margin: 14px 0 22px; height: 56px; border-radius: 10px; background: repeating-linear-gradient(135deg, rgba(255,184,28,0.35) 0 12px, rgba(255,184,28,0.12) 12px 24px); border: 1px solid rgba(255,184,28,0.5); display: flex; align-items: center; justify-content: center; }
+.f1p__bar span { font-family: var(--f-mono); font-size: 20px; color: var(--text); background: rgba(5,7,10,0.7); padding: 4px 12px; border-radius: 6px; }
+.f1p__svg { width: 100%; height: auto; margin: 24px 0 18px; font-family: var(--f-mono); }
+.f1p__row { display: flex; align-items: center; gap: 14px; }
+.f1p__row .f1p__b { flex: none; padding: 0; }
+.f1p__bv { font-family: var(--f-mono); font-size: 24px; color: var(--amber); white-space: nowrap; }

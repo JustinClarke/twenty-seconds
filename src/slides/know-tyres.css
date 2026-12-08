@@ -1,0 +1,14 @@
+.know-tyres__col { width: 560px; display: flex; flex-direction: column; gap: 14px; }
+.know-tyres__svg { display: block; }
+.know-tyres__gaps { display: flex; justify-content: space-between; font-family: var(--f-mono); }
+.know-tyres__gaps div { display: flex; flex-direction: column; gap: 4px; }
+.know-tyres__gaps .l { font-size: 15px; color: var(--dim); letter-spacing: 0.1em; }
+.know-tyres__gaps b { font-size: 36px; }
+.know-tyres__p { margin: 6px 0 0; font-size: 20px; line-height: 1.3; color: var(--text-2); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.know-tyres__col .kpi .v { font-size: 62px; }
+
+.know-tyres__donut { display: flex; align-items: center; gap: 22px; }
+.know-tyres__leg { display: flex; flex-direction: column; gap: 8px; font-size: 22px; }
+.know-tyres__leg div { display: flex; align-items: center; gap: 10px; }
+.know-tyres__leg i { width: 16px; height: 16px; border-radius: 50%; flex: none; }
+.know-tyres__leg span { font-family: var(--f-mono); font-size: 18px; color: var(--text-2); margin-left: 6px; }

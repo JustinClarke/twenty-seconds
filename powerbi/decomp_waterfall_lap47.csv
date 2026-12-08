@@ -1,0 +1,15 @@
+driver,lap,order,component,label,value_s
+HAM,47,0,base,Base track pace,80.716
+HAM,47,1,fuel,Fuel load,0.943
+HAM,47,2,compound,Tyre compound/wear,0.352
+HAM,47,3,constructor,Car (constructor),-1.304
+HAM,47,4,dirtyAir,Dirty air,0.331
+HAM,47,5,skill,Driver skill (closure),-0.996
+HAM,47,6,lapTime,Lap time,80.042
+VER,47,0,base,Base track pace,80.716
+VER,47,1,fuel,Fuel load,0.943
+VER,47,2,compound,Tyre compound/wear,0.484
+VER,47,3,constructor,Car (constructor),-1.161
+VER,47,4,dirtyAir,Dirty air,0.0
+VER,47,5,skill,Driver skill (closure),-0.911
+VER,47,6,lapTime,Lap time,80.071

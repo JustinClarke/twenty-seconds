@@ -1,0 +1,5 @@
+code,team,era,carIsoS,carSource,nLaps,nPureLaps,pureSkillGainS,pureSkillSe,pureSkillShrunkS,pureConfidencePct,pureTrust,relPaceGainS,relPaceShrunkS,relPaceSe,relConfidencePct,relTrust,paceIsolatedGainS,tyreOffsetS,dirtyAirShare
+GAS,Red Bull Racing,pre2022,-0.852,driver_id,62,62,-0.538,0.08,-0.522,0.0,suppress,-0.584,-0.569,0.133,83.0,solid,-0.538,-0.038,0.339
+VER,Red Bull Racing,pre2022,-0.852,driver_id,57,57,0.807,0.083,0.781,0.0,suppress,0.833,0.815,0.119,84.0,solid,0.807,-0.018,0.018
+BOT,Mercedes,pre2022,-1.596,driver_id,54,54,-0.965,0.085,-0.931,0.0,suppress,-2.016,-1.0,0.821,43.0,thin,-0.965,-0.163,0.259
+HAM,Mercedes,pre2022,-1.596,driver_id,54,54,0.489,0.085,0.472,0.0,suppress,1.083,1.053,0.137,83.0,solid,0.489,-0.062,0.037

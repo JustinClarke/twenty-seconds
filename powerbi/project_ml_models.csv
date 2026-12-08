@@ -1,0 +1,6 @@
+name,family,kind,metric,higherIsBetter,cv,eval,baseline,beatsBaseline,significant,nTrain
+degradation_regressor_p10,degradation_regressor,quantile,pinball,False,0.422,0.369,0.531,True,True,83424
+degradation_regressor_p50,degradation_regressor,quantile,pinball,False,0.87,0.802,0.979,True,True,83424
+degradation_regressor_p90,degradation_regressor,quantile,pinball,False,0.452,0.434,0.49,True,True,83424
+cliff_classifier,cliff_classifier,classification,macro_f1,True,0.366,0.388,0.196,True,True,105525
+stint_life_regressor,stint_life_regressor,survival,aft_nloglik,False,2.137,2.131,2.322,True,True,124501

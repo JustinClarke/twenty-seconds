@@ -1,0 +1,13 @@
+.a3 { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; }
+.a3__cols { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.a3__cols > .panel { padding: 16px 20px; }
+.a3__list { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.a3__item { flex: 1; min-height: 0; border-left: 4px solid var(--c, var(--line-2)); padding: 2px 0 2px 14px; display: flex; flex-direction: column; justify-content: center; }
+.a3__item h4 { margin: 0; font-size: 21px; font-weight: 600; line-height: 1.15; color: var(--text); }
+.a3__item p { margin: 3px 0 0; font-size: 18px; line-height: 1.22; color: var(--text-2); }
+.a3__item p b { font-family: var(--f-mono); font-weight: 400; color: var(--amber); font-size: 16px; }
+.a3__key { display: flex; gap: 18px; font-family: var(--f-mono); font-size: 13px; color: var(--dim); }
+.a3__key i { display: inline-block; width: 4px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+.a3__ethics { flex: none; display: flex; gap: 24px; align-items: center; background: rgba(16,22,29,0.92); border: 1px solid var(--line); border-radius: 12px; padding: 12px 24px; font-size: 19px; line-height: 1.28; color: var(--text-2); }
+.a3__ethics .lbl { font-family: var(--f-mono); font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--merc); white-space: nowrap; }
+.a3__ethics b { color: var(--text); font-weight: 600; }

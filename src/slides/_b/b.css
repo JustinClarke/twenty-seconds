@@ -1,0 +1,7 @@
+.b-fade { transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+.capture .b-fade { transition: none !important; }
+.b-chart text { font-family: var(--f-mono); font-size: 15px; fill: var(--dim); }
+.b-chart .lbl { fill: var(--text-2); }
+.b-chart .strong { fill: var(--text); font-weight: 700; }
+.b-chart .tick-grid line { stroke: rgba(255,255,255,0.07); }
+.b-kpi-row { display: flex; align-items: baseline; gap: 14px; }

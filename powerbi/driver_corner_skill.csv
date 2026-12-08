@@ -1,0 +1,19 @@
+driver,team,phase,skill_s,z,corner_skill_index
+VER,Red Bull Racing,braking,-0.045,-1.14,-3.31
+VER,Red Bull Racing,mid,-0.059,-1.76,-3.31
+VER,Red Bull Racing,exit,-0.056,-0.41,-3.31
+HAM,Mercedes,braking,-0.027,-0.66,-1.02
+HAM,Mercedes,mid,-0.037,-1.1,-1.02
+HAM,Mercedes,exit,0.102,0.75,-1.02
+VET,Ferrari,braking,0.01,0.25,-0.14
+VET,Ferrari,mid,0.015,0.46,-0.14
+VET,Ferrari,exit,-0.116,-0.85,-0.14
+LEC,Ferrari,braking,-0.01,-0.25,0.14
+LEC,Ferrari,mid,-0.015,-0.46,0.14
+LEC,Ferrari,exit,0.116,0.85,0.14
+BOT,Mercedes,braking,0.027,0.66,1.02
+BOT,Mercedes,mid,0.037,1.1,1.02
+BOT,Mercedes,exit,-0.102,-0.75,1.02
+GAS,Red Bull Racing,braking,0.037,0.93,2.22
+GAS,Red Bull Racing,mid,0.028,0.85,2.22
+GAS,Red Bull Racing,exit,0.059,0.43,2.22
